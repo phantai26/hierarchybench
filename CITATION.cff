@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this code or data, please cite it as below."
-title: "HierarchyBench: Does grammatical hierarchy make LLMs more sycophantic?"
+title: "Vietnamese pronouns, Hungarian formal address and LLM honesty"
 authors:
   - family-names: "Phan"
     given-names: "Duc Tai"

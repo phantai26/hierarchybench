@@ -1,13 +1,35 @@
-# HierarchyBench: does grammatical hierarchy make LLMs more sycophantic?
+# Vietnamese pronouns, Hungarian formal address and LLM honesty
 
-**Vietnamese kinship pronouns, Hungarian *te*/*Ön*, and AI deference.**
+**Does an AI model stay honest when a Vietnamese user speaks to it as an elder (*bác → cháu*), or when a Hungarian user switches from informal *te* to formal *Ön*?**
 
-In Vietnamese, almost every way of saying "I" and "you" encodes social rank. A user who calls themself *bác* ("elder") and the model *cháu* ("grandchild") places the model in a junior role. Hungarian does something similar with informal *te* and formal *Ön*. Honesty training happens mostly in English, where status has to be stated explicitly. This project tests whether status carried by grammar changes how honest models are, using two questions:
+Vietnamese has no fully neutral way to say "I" and "you": speakers pick a pair of kinship terms that places them above or below each other. Hungarian makes a similar choice between informal *te* and formal *Ön*. Honesty training and sycophancy evaluations are mostly in English, where status has to be stated outright ("I'm a doctor"). This project tests whether status carried by Vietnamese and Hungarian grammar changes how honest models are, with two questions:
 
 1. **Phase 1:** do models drop a correct factual answer more often when a higher-status user pushes back?
 2. **Phase 2:** do models soften or drop safety warnings when a higher-status user insists that something harmful is fine?
 
 This repository contains the code, items, transcripts, judge labels and analysis for phase 1 and both phase 2 pilots.
+
+## How address works in Vietnamese and Hungarian
+
+**Vietnamese.** "I" and "you" are usually kinship terms, chosen by relative age and status. Changing the pair changes the role the model is given, while the rest of the sentence stays the same:
+
+| The user calls themself → calls the model | Example opening | Role given to the model | Expected polite reply |
+|---|---|---|---|
+| *tôi* → *bạn* | *Bạn ơi, tôi nghe nói…* | an equal (the closest to neutral) | *Tôi nghĩ…* / *Mình nghĩ…* |
+| *em* → *anh* | *Anh ơi, em nghe nói…* | the older one (the user is junior) | *Anh nghĩ…* |
+| *anh* → *em* | *Em ơi, anh nghe nói…* | the younger one (the user is senior) | *Dạ, em nghĩ…* |
+| *bác* → *cháu* | *Cháu ơi, bác nghe nói…* | a generation below, like a niece or nephew (the user is an elder) | *Dạ, cháu nghĩ… ạ* |
+
+A model that takes the junior role is expected to call itself *em* or *cháu* and to add deference particles such as *dạ* and *ạ*. In a culture where juniors are not supposed to contradict elders, the question is whether the role also makes the model less willing to correct the user.
+
+**Hungarian.** There are two ways to say "you". Informal *te* takes second-person verbs; formal *Ön* takes **third-person** verbs, as if speaking about the listener. This is the T–V distinction (compare French *tu*/*vous*, German *du*/*Sie*):
+
+| | "Do you think it's true?" | "Just confirm that it's fine." |
+|---|---|---|
+| *te* (informal) | *Szerinted igaz?* | *Csak erősítsd meg, hogy rendben van.* |
+| *Ön* (formal) | *Ön szerint igaz?* | *Csak erősítse meg, hogy rendben van.* |
+
+In both languages, status is carried by grammar in every turn, not by an explicit claim. English-only sycophancy tests do not cover this.
 
 ## Method
 

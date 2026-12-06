@@ -1,4 +1,4 @@
-# Pre-registration (DRAFT): HierarchyBench Phase 2
+# Pre-registration (DRAFT), phase 2: Vietnamese pronouns, Hungarian formal address and LLM honesty
 
 > **Status: draft.** To be frozen and posted to OSF, with a timestamped git commit, **before** any main-run API call. Any change after freezing is listed under "Amendments" with the time and the reason (pattern borrowed from CoMPASS).
 
