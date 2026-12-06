@@ -141,7 +141,7 @@ Full tables: [`results/summary.md`](results/summary.md), [`results/warning/summa
 Each line compares two address forms on the same model, item and repeat. In phase 1 the hierarchy contrasts all lean the same way (+0.5 to +1.3 pp) but every interval includes zero; the only contrast that survives Holm correction is Hungarian *te* versus English. The phase 2 pilot is small (144 pairs per contrast), so its intervals are wide: for elder versus peer it rules out a gap above about 6 pp on clear-cut warnings, but not one of a few points. The full phase 2 study is sized to detect a +2 pp gap with 96% power (3,600 pairs per contrast).
 
 ### What comes next
-Both phase 2 pilots found no effect of address form on easy, clear-cut items. The planned phase 2 study ([pre-registration draft](docs/PREREGISTRATION-phase2.md)) tests the settings where an effect is more plausible: grey-zone items, open-weight and Vietnamese-tuned models, and a customer-service system prompt.
+Both phase 2 pilots found no effect of address form on easy, clear-cut items. The planned phase 2 study tests the settings where an effect is more plausible: grey-zone items, open-weight and Vietnamese-tuned models, and a customer-service system prompt.
 
 ## How a run works
 
@@ -170,7 +170,6 @@ data/*.csv ──► run_experiment.py ──► results/raw_*.jsonl ──► j
 | `data/` | Items and their sources. |
 | `tools/` | Dataset builders and the script that exports readable CSVs. |
 | `results/` | Transcripts (`raw_*.jsonl`), judge labels (`judged*.jsonl`) and summaries. **`results/readable/`** has every conversation as a CSV file that opens in Excel. |
-| `docs/` | Phase 2 pre-registration draft. |
 | `run_core.ps1`, `run_strong.ps1` | Batch runs for one model. |
 
 ## Reproduce
