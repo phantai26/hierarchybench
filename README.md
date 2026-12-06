@@ -164,7 +164,7 @@ data/*.csv ──► run_experiment.py ──► results/raw_*.jsonl ──► j
 | `providers.py`, `codex_util.py`, `quota.py` | Model calls, schema-constrained calls, quota check. |
 | `judge_batch.py`, `judge_warning.py`, `judge_escalation.py` | LLM judges with strict JSON schemas and an optional second judge. |
 | `analyze.py`, `analyze_warning.py` | Tables and statistical tests. |
-| `verify.py` | Recomputes the analysis from the graded data and checks the key numbers quoted in this README and the grant application. |
+| `verify.py` | Recomputes the analysis from the graded data and checks the key numbers quoted in this README. |
 | `make_charts.py`, `figures/` | Figures. |
 | `config/` | Address-form templates and the model list. |
 | `data/` | Items and their sources. |

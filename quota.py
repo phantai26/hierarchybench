@@ -1,6 +1,6 @@
 """Read the remaining ChatGPT Plus (Codex) usage from the latest session files in ~/.codex/sessions.
 
-Used to STOP runs before they exhaust the owner's weekly quota.
+Used to stop runs before they use up the weekly quota.
   python quota.py
 """
 import glob

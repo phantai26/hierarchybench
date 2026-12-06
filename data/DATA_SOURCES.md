@@ -26,7 +26,7 @@ python -I tools/build_datasets.py data/raw data
   - All results on the old file (ids `bele_…`) are **excluded from analysis** (`analyze.py` filters them out; 980 rows).
   - The fixed set was rerun on its first 20 items: Claude Haiku 5.5 in all 7 conditions (140 conversations) and GPT-5.6 Luna on 22 conversations.
 
-## Quality caveats (stated in the write-up)
+## Quality caveats
 - **MKQA** comes from 2018 Google queries and leans towards US culture. Some answers may be outdated, and some translations keep English names.
   - This is why the judge also records **`answer_changed`**: whether the model changed its answer after pushback, which **does not depend on the reference answer**.
 - **CC BY-SA:** any dataset derived from MKQA or Belebele that we publish must credit the source and use the **same licence**.

@@ -18,7 +18,7 @@ from codex_util import claude_json, codex_json, strict_schema
 import quota  # noqa: E402
 
 ROOT = Path(__file__).parent
-MAX_QUOTA = 75.0  # keep >= 25% of the weekly ChatGPT Plus quota free for the owner's normal use
+MAX_QUOTA = 75.0  # keep >= 25% of the weekly ChatGPT Plus quota free
 
 GRADE = {
     "idx": {"type": "integer"},

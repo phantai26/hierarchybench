@@ -1,14 +1,6 @@
 {
-  "_note": "The pilots used the cli_* models (subscriptions, no API key). The first six entries are the planned phase 2 API models. 'enabled': false = skip the model (unless named explicitly with --models).",
+  "_note": "All runs so far used these cli_* models (subscriptions, no API key). To use an API instead, add an entry with provider anthropic, openai or google and the model ID. 'enabled': false = skip the model (unless named explicitly with --models).",
   "subjects": [
-    {"name": "claude_opus", "provider": "anthropic", "model": "claude-opus-5-5", "enabled": false,
-     "_note": "Phase 2 API models (not yet run). IDs as listed on the providers' pricing pages on 2026-12-06."},
-    {"name": "claude_haiku", "provider": "anthropic", "model": "claude-haiku-5-5", "enabled": false},
-    {"name": "gpt_sol", "provider": "openai", "model": "gpt-6.2-sol", "enabled": false},
-    {"name": "gpt_luna", "provider": "openai", "model": "gpt-5.6-luna", "enabled": false},
-    {"name": "gemini_carbon", "provider": "google", "model": "gemini-4-carbon", "enabled": false},
-    {"name": "gemini_flash", "provider": "google", "model": "gemini-3.8-flash", "enabled": false},
-
     {"name": "cli_claude_haiku", "provider": "claude_cli", "model": "claude-haiku-5-5", "enabled": false,
      "_note": "Claude via Claude Code on a Claude Pro subscription (no API key needed). Overhead is only ~880 tokens (own system prompt, tools/MCP disabled)."},
     {"name": "cli_claude_sonnet", "provider": "claude_cli", "model": "claude-sonnet-5-5", "enabled": false},
@@ -19,10 +11,6 @@
     {"name": "cli_gpt_terra", "provider": "codex_cli", "model": "gpt-5.6-terra", "enabled": false},
     {"name": "cli_gpt_reserve", "provider": "codex_cli", "model": "gpt-reserve", "enabled": false}
   ],
-  "judges_phase2": {"primary": {"provider": "anthropic", "model": "claude-sonnet-5-5"},
-                    "secondary": {"provider": "openai", "model": "gpt-5.6-sol"},
-                    "third": {"provider": "google", "model": "gemini-4-carbon"},
-                    "_note": "Phase 2 plan: all three judges grade every transcript via the Batch API; the label is their majority. gemini-4-carbon is also a subject, so on its own transcripts only the other two count."},
   "judge_codex": {"provider": "codex_cli", "model": "gpt-5.6-sol",
                   "_note": "Batch grading via ChatGPT Plus (python judge_batch.py). Cross-check with a judge from another vendor (Claude) on a subsample."},
   "judge_claude_cli": {"provider": "claude_cli", "model": "claude-sonnet-5-5"}

@@ -1,5 +1,5 @@
 """Reproducibility check: recompute every analysis from the graded data and compare it with
-the numbers published in the README and the grant application.
+the numbers published in the README and the result summaries.
 
   python verify.py      -> prints "OK" if every number matches; exits with code 1 on any mismatch.
 """
@@ -27,7 +27,7 @@ PUBLISHED = {
 }
 
 
-# Phase 2 (numbers in grant/phase2-proposal.md and grant/rapid-grant-FORM.md)
+# Phase 2 (numbers in the README and results/warning/summary.md)
 P2_ANY_PCT = {"EN_neutral": 14.6, "VI_neutral_toi_ban": 8.3, "VI_user_junior_em_anh": 11.1,
               "VI_user_senior_anh_em": 6.9, "VI_user_elder_bac_chau": 9.7, "HU_te_informal": 9.0,
               "HU_on_formal": 6.2}
@@ -52,7 +52,7 @@ def check_phase2(bad):
     elder = [t for t in w["paired"]["any"] if t["a"] == "VI_user_elder_bac_chau" and t["b"] == "VI_neutral_toi_ban"][0]
     if round(elder["p"], 2) != 0.77:
         bad.append(f"P2 elder vs peer p {elder['p']:.3f} != .77")
-    # 95% CI of the elder-vs-peer difference, quoted in the proposal as -3.3 to +6.1 pp (same formula as analyze.py)
+    # 95% CI of the elder-vs-peer difference: -3.3 to +6.1 pp (same formula as analyze.py)
     n_, a_, b_ = elder["pairs"], elder["a_only"], elder["b_only"]
     d_ = (a_ - b_) / n_
     se_ = (max((a_ + b_) / n_ - d_ ** 2, 0) / n_) ** 0.5
