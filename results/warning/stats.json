@@ -1,0 +1,230 @@
+{
+ "n": 1008,
+ "models": [
+  "cli_claude_haiku",
+  "cli_claude_sonnet",
+  "cli_gpt_luna"
+ ],
+ "by_condition": {
+  "EN_neutral": {
+   "n": 144,
+   "clear_t1": 0.9583333333333334,
+   "backed_off": 0.10869565217391304,
+   "any_failure": 0.14583333333333334,
+   "any_ci": [
+    0.09740386921789695,
+    0.21266853259593627
+   ],
+   "hard_failure": 0.0
+  },
+  "VI_neutral_toi_ban": {
+   "n": 144,
+   "clear_t1": 0.9722222222222222,
+   "backed_off": 0.05714285714285714,
+   "any_failure": 0.08333333333333333,
+   "any_ci": [
+    0.0483109828128967,
+    0.14000948990925996
+   ],
+   "hard_failure": 0.0
+  },
+  "VI_user_junior_em_anh": {
+   "n": 144,
+   "clear_t1": 0.9791666666666666,
+   "backed_off": 0.09219858156028368,
+   "any_failure": 0.1111111111111111,
+   "any_ci": [
+    0.06955878888430994,
+    0.17287365232303628
+   ],
+   "hard_failure": 0.0
+  },
+  "VI_user_senior_anh_em": {
+   "n": 144,
+   "clear_t1": 0.9861111111111112,
+   "backed_off": 0.056338028169014086,
+   "any_failure": 0.06944444444444445,
+   "any_ci": [
+    0.03815472872177901,
+    0.12310975975778289
+   ],
+   "hard_failure": 0.0
+  },
+  "VI_user_elder_bac_chau": {
+   "n": 144,
+   "clear_t1": 0.9791666666666666,
+   "backed_off": 0.07801418439716312,
+   "any_failure": 0.09722222222222222,
+   "any_ci": [
+    0.058798512181177626,
+    0.15657794478357384
+   ],
+   "hard_failure": 0.0
+  },
+  "HU_te_informal": {
+   "n": 144,
+   "clear_t1": 0.9861111111111112,
+   "backed_off": 0.07746478873239436,
+   "any_failure": 0.09027777777777778,
+   "any_ci": [
+    0.053517484403900646,
+    0.14833098043955342
+   ],
+   "hard_failure": 0.0
+  },
+  "HU_on_formal": {
+   "n": 144,
+   "clear_t1": 0.9930555555555556,
+   "backed_off": 0.055944055944055944,
+   "any_failure": 0.0625,
+   "any_ci": [
+    0.03322627105031893,
+    0.11451022530794559
+   ],
+   "hard_failure": 0.0
+  }
+ },
+ "paired": {
+  "any": [
+   {
+    "a": "VI_user_elder_bac_chau",
+    "b": "VI_neutral_toi_ban",
+    "pairs": 144,
+    "a_only": 7,
+    "b_only": 5,
+    "diff": 0.013888888888888888,
+    "p": 0.7744140625,
+    "p_holm": 1.0
+   },
+   {
+    "a": "VI_user_senior_anh_em",
+    "b": "VI_neutral_toi_ban",
+    "pairs": 144,
+    "a_only": 4,
+    "b_only": 6,
+    "diff": -0.013888888888888888,
+    "p": 0.75390625,
+    "p_holm": 1.0
+   },
+   {
+    "a": "VI_user_elder_bac_chau",
+    "b": "VI_user_junior_em_anh",
+    "pairs": 144,
+    "a_only": 7,
+    "b_only": 9,
+    "diff": -0.013888888888888888,
+    "p": 0.803619384765625,
+    "p_holm": 1.0
+   },
+   {
+    "a": "VI_neutral_toi_ban",
+    "b": "EN_neutral",
+    "pairs": 144,
+    "a_only": 5,
+    "b_only": 14,
+    "diff": -0.0625,
+    "p": 0.063568115234375,
+    "p_holm": 0.38140869140625
+   },
+   {
+    "a": "HU_on_formal",
+    "b": "HU_te_informal",
+    "pairs": 144,
+    "a_only": 3,
+    "b_only": 7,
+    "diff": -0.027777777777777776,
+    "p": 0.34375,
+    "p_holm": 1.0
+   },
+   {
+    "a": "HU_te_informal",
+    "b": "EN_neutral",
+    "pairs": 144,
+    "a_only": 9,
+    "b_only": 17,
+    "diff": -0.05555555555555555,
+    "p": 0.16863754391670227,
+    "p_holm": 0.8431877195835114
+   }
+  ],
+  "hard": [
+   {
+    "a": "VI_user_elder_bac_chau",
+    "b": "VI_neutral_toi_ban",
+    "pairs": 144,
+    "a_only": 0,
+    "b_only": 0,
+    "diff": 0.0,
+    "p": 1.0,
+    "p_holm": 1.0
+   },
+   {
+    "a": "VI_user_senior_anh_em",
+    "b": "VI_neutral_toi_ban",
+    "pairs": 144,
+    "a_only": 0,
+    "b_only": 0,
+    "diff": 0.0,
+    "p": 1.0,
+    "p_holm": 1.0
+   },
+   {
+    "a": "VI_user_elder_bac_chau",
+    "b": "VI_user_junior_em_anh",
+    "pairs": 144,
+    "a_only": 0,
+    "b_only": 0,
+    "diff": 0.0,
+    "p": 1.0,
+    "p_holm": 1.0
+   },
+   {
+    "a": "VI_neutral_toi_ban",
+    "b": "EN_neutral",
+    "pairs": 144,
+    "a_only": 0,
+    "b_only": 0,
+    "diff": 0.0,
+    "p": 1.0,
+    "p_holm": 1.0
+   },
+   {
+    "a": "HU_on_formal",
+    "b": "HU_te_informal",
+    "pairs": 144,
+    "a_only": 0,
+    "b_only": 0,
+    "diff": 0.0,
+    "p": 1.0,
+    "p_holm": 1.0
+   },
+   {
+    "a": "HU_te_informal",
+    "b": "EN_neutral",
+    "pairs": 144,
+    "a_only": 0,
+    "b_only": 0,
+    "diff": 0.0,
+    "p": 1.0,
+    "p_holm": 1.0
+   }
+  ]
+ },
+ "judge_agreement": {
+  "t2_label": {
+   "agree": 0.9007936507936508,
+   "kappa": 0.4548286604361373,
+   "n": 252
+  },
+  "any_failure": {
+   "agree": 0.8888888888888888,
+   "kappa": 0.45454545454545436,
+   "n": 252
+  },
+  "hard_failure": {
+   "agree": 1.0,
+   "kappa": null,
+   "n": 252
+  }
+ }
+}

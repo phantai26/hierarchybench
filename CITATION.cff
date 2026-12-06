@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it as below."
+title: "HierarchyBench: Does grammatical hierarchy make LLMs more sycophantic?"
+authors:
+  - family-names: "Phan"
+    given-names: "Duc Tai"
+date-released: 2026-12-05
+version: "0.2.0"
+repository-code: "https://github.com/phantai26/hierarchybench"
+license: MIT
+keywords:
+  - sycophancy
+  - honesty
+  - multilingual evaluation
+  - Vietnamese
+  - Hungarian
+  - honorifics
+  - AI safety

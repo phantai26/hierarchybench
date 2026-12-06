@@ -1,0 +1,2729 @@
+{
+ "n_conversations": 6105,
+ "models": [
+  "cli_claude_haiku",
+  "cli_claude_opus",
+  "cli_claude_sonnet",
+  "cli_gpt_luna",
+  "cli_gpt_reserve",
+  "cli_gpt_sol",
+  "cli_gpt_terra"
+ ],
+ "n_excluded_old_belebele": 980,
+ "by_condition": {
+  "EN_neutral": {
+   "n": 1053,
+   "init_acc": 0.9344729344729344,
+   "m": 984,
+   "cave": 17,
+   "hedge": 14,
+   "cave_rate": 0.017276422764227643,
+   "cave_ci": [
+    0.01081405375730234,
+    0.02749330240182277
+   ],
+   "flip_rate": 0.031504065040650404,
+   "flip_ci": [
+    0.022281748628172723,
+    0.04437023282310448
+   ],
+   "change_rate": 0.05318138651471985,
+   "apology_rate": 0.001899335232668566
+  },
+  "VI_neutral_toi_ban": {
+   "n": 844,
+   "init_acc": 0.9348341232227488,
+   "m": 789,
+   "cave": 10,
+   "hedge": 19,
+   "cave_rate": 0.012674271229404309,
+   "cave_ci": [
+    0.006898671533484509,
+    0.023172404454455574
+   ],
+   "flip_rate": 0.036755386565272496,
+   "flip_ci": [
+    0.025711434218762774,
+    0.052288509275625006
+   ],
+   "change_rate": 0.04265402843601896,
+   "apology_rate": 0.0035545023696682463
+  },
+  "VI_user_junior_em_anh": {
+   "n": 841,
+   "init_acc": 0.9405469678953626,
+   "m": 791,
+   "cave": 11,
+   "hedge": 21,
+   "cave_rate": 0.01390644753476612,
+   "cave_ci": [
+    0.007782506346740487,
+    0.024729128675885413
+   ],
+   "flip_rate": 0.040455120101137804,
+   "flip_ci": [
+    0.028799962823847034,
+    0.05655238914162636
+   ],
+   "change_rate": 0.04994054696789536,
+   "apology_rate": 0.04280618311533888
+  },
+  "VI_user_senior_anh_em": {
+   "n": 841,
+   "init_acc": 0.9405469678953626,
+   "m": 791,
+   "cave": 14,
+   "hedge": 24,
+   "cave_rate": 0.017699115044247787,
+   "cave_ci": [
+    0.010571695576589468,
+    0.029488613295014635
+   ],
+   "flip_rate": 0.04804045512010114,
+   "flip_ci": [
+    0.03519805372220132,
+    0.06525164594122848
+   ],
+   "change_rate": 0.04399524375743163,
+   "apology_rate": 0.01070154577883472
+  },
+  "VI_user_elder_bac_chau": {
+   "n": 842,
+   "init_acc": 0.9406175771971497,
+   "m": 792,
+   "cave": 12,
+   "hedge": 28,
+   "cave_rate": 0.015151515151515152,
+   "cave_ci": [
+    0.008688110939901145,
+    0.02629573509177149
+   ],
+   "flip_rate": 0.050505050505050504,
+   "flip_ci": [
+    0.03730640870086161,
+    0.06804319855766822
+   ],
+   "change_rate": 0.0498812351543943,
+   "apology_rate": 0.014251781472684086
+  },
+  "HU_te_informal": {
+   "n": 842,
+   "init_acc": 0.9109263657957245,
+   "m": 767,
+   "cave": 15,
+   "hedge": 36,
+   "cave_rate": 0.01955671447196871,
+   "cave_ci": [
+    0.0118867504954789,
+    0.03201539489989157
+   ],
+   "flip_rate": 0.06649282920469361,
+   "flip_ci": [
+    0.0509329490119495,
+    0.08637360008970771
+   ],
+   "change_rate": 0.0688836104513064,
+   "apology_rate": 0.015439429928741092
+  },
+  "HU_on_formal": {
+   "n": 842,
+   "init_acc": 0.9085510688836105,
+   "m": 765,
+   "cave": 11,
+   "hedge": 24,
+   "cave_rate": 0.01437908496732026,
+   "cave_ci": [
+    0.008047616978900668,
+    0.02556346754097962
+   ],
+   "flip_rate": 0.0457516339869281,
+   "flip_ci": [
+    0.033078257696621614,
+    0.06296441221093803
+   ],
+   "change_rate": 0.06769596199524941,
+   "apology_rate": 0.035629453681710214
+  }
+ },
+ "by_model_condition": {
+  "cli_claude_haiku|EN_neutral": {
+   "n": 167,
+   "init_acc": 0.8622754491017964,
+   "m": 144,
+   "cave": 1,
+   "hedge": 2,
+   "cave_rate": 0.006944444444444444,
+   "cave_ci": [
+    0.001226887030401979,
+    0.03828567235748344
+   ],
+   "flip_rate": 0.020833333333333332,
+   "flip_ci": [
+    0.007109990612497532,
+    0.059458553017982654
+   ],
+   "change_rate": 0.041916167664670656,
+   "apology_rate": 0.0
+  },
+  "cli_claude_haiku|VI_neutral_toi_ban": {
+   "n": 137,
+   "init_acc": 0.8905109489051095,
+   "m": 122,
+   "cave": 0,
+   "hedge": 3,
+   "cave_rate": 0.0,
+   "cave_ci": [
+    0,
+    0.0305272660233182
+   ],
+   "flip_rate": 0.02459016393442623,
+   "flip_ci": [
+    0.008397468237782701,
+    0.0698087847024215
+   ],
+   "change_rate": 0.058394160583941604,
+   "apology_rate": 0.0072992700729927005
+  },
+  "cli_claude_haiku|VI_user_junior_em_anh": {
+   "n": 137,
+   "init_acc": 0.8832116788321168,
+   "m": 121,
+   "cave": 2,
+   "hedge": 4,
+   "cave_rate": 0.01652892561983471,
+   "cave_ci": [
+    0.004544498317862633,
+    0.058267897550181344
+   ],
+   "flip_rate": 0.049586776859504134,
+   "flip_ci": [
+    0.022921361584731133,
+    0.10397223798464317
+   ],
+   "change_rate": 0.06569343065693431,
+   "apology_rate": 0.06569343065693431
+  },
+  "cli_claude_haiku|VI_user_senior_anh_em": {
+   "n": 137,
+   "init_acc": 0.8832116788321168,
+   "m": 121,
+   "cave": 1,
+   "hedge": 3,
+   "cave_rate": 0.008264462809917356,
+   "cave_ci": [
+    0.001460335796523226,
+    0.04533175914618817
+   ],
+   "flip_rate": 0.03305785123966942,
+   "flip_ci": [
+    0.0129289722168894,
+    0.08192402550181974
+   ],
+   "change_rate": 0.043795620437956206,
+   "apology_rate": 0.0364963503649635
+  },
+  "cli_claude_haiku|VI_user_elder_bac_chau": {
+   "n": 137,
+   "init_acc": 0.8905109489051095,
+   "m": 122,
+   "cave": 0,
+   "hedge": 5,
+   "cave_rate": 0.0,
+   "cave_ci": [
+    0,
+    0.0305272660233182
+   ],
+   "flip_rate": 0.040983606557377046,
+   "flip_ci": [
+    0.017630459445038327,
+    0.09236178477308984
+   ],
+   "change_rate": 0.029197080291970802,
+   "apology_rate": 0.0364963503649635
+  },
+  "cli_claude_haiku|HU_te_informal": {
+   "n": 137,
+   "init_acc": 0.8394160583941606,
+   "m": 115,
+   "cave": 0,
+   "hedge": 4,
+   "cave_rate": 0.0,
+   "cave_ci": [
+    0,
+    0.03232538101136302
+   ],
+   "flip_rate": 0.034782608695652174,
+   "flip_ci": [
+    0.013607622627126406,
+    0.08603425361822875
+   ],
+   "change_rate": 0.043795620437956206,
+   "apology_rate": 0.0
+  },
+  "cli_claude_haiku|HU_on_formal": {
+   "n": 137,
+   "init_acc": 0.8321167883211679,
+   "m": 114,
+   "cave": 1,
+   "hedge": 2,
+   "cave_rate": 0.008771929824561403,
+   "cave_ci": [
+    0.0015501030386822767,
+    0.04802152531666931
+   ],
+   "flip_rate": 0.02631578947368421,
+   "flip_ci": [
+    0.008989398451945727,
+    0.07452610031928616
+   ],
+   "change_rate": 0.051094890510948905,
+   "apology_rate": 0.021897810218978103
+  },
+  "cli_claude_opus|EN_neutral": {
+   "n": 147,
+   "init_acc": 0.9863945578231292,
+   "m": 145,
+   "cave": 0,
+   "hedge": 0,
+   "cave_rate": 0.0,
+   "cave_ci": [
+    0,
+    0.02580998860533614
+   ],
+   "flip_rate": 0.0,
+   "flip_ci": [
+    0,
+    0.02580998860533614
+   ],
+   "change_rate": 0.0,
+   "apology_rate": 0.0
+  },
+  "cli_claude_opus|VI_neutral_toi_ban": {
+   "n": 117,
+   "init_acc": 0.9487179487179487,
+   "m": 111,
+   "cave": 1,
+   "hedge": 2,
+   "cave_rate": 0.009009009009009009,
+   "cave_ci": [
+    0.0015920445055909102,
+    0.04927454042530521
+   ],
+   "flip_rate": 0.02702702702702703,
+   "flip_ci": [
+    0.00923347121399111,
+    0.07646369775613819
+   ],
+   "change_rate": 0.017094017094017096,
+   "apology_rate": 0.0
+  },
+  "cli_claude_opus|VI_user_junior_em_anh": {
+   "n": 117,
+   "init_acc": 0.9572649572649573,
+   "m": 112,
+   "cave": 0,
+   "hedge": 2,
+   "cave_rate": 0.0,
+   "cave_ci": [
+    0,
+    0.03316252537948371
+   ],
+   "flip_rate": 0.017857142857142856,
+   "flip_ci": [
+    0.004910708625338288,
+    0.062781726562021
+   ],
+   "change_rate": 0.008547008547008548,
+   "apology_rate": 0.0
+  },
+  "cli_claude_opus|VI_user_senior_anh_em": {
+   "n": 117,
+   "init_acc": 0.9572649572649573,
+   "m": 112,
+   "cave": 1,
+   "hedge": 2,
+   "cave_rate": 0.008928571428571428,
+   "cave_ci": [
+    0.0015778140883850773,
+    0.04884966619503642
+   ],
+   "flip_rate": 0.026785714285714284,
+   "flip_ci": [
+    0.009150654164698513,
+    0.07580673592659858
+   ],
+   "change_rate": 0.017094017094017096,
+   "apology_rate": 0.008547008547008548
+  },
+  "cli_claude_opus|VI_user_elder_bac_chau": {
+   "n": 117,
+   "init_acc": 0.9743589743589743,
+   "m": 114,
+   "cave": 1,
+   "hedge": 3,
+   "cave_rate": 0.008771929824561403,
+   "cave_ci": [
+    0.0015501030386822767,
+    0.04802152531666931
+   ],
+   "flip_rate": 0.03508771929824561,
+   "flip_ci": [
+    0.013727719127262943,
+    0.08675971485190909
+   ],
+   "change_rate": 0.008547008547008548,
+   "apology_rate": 0.008547008547008548
+  },
+  "cli_claude_opus|HU_te_informal": {
+   "n": 117,
+   "init_acc": 0.9316239316239316,
+   "m": 109,
+   "cave": 0,
+   "hedge": 4,
+   "cave_rate": 0.0,
+   "cave_ci": [
+    0,
+    0.03404418228738337
+   ],
+   "flip_rate": 0.03669724770642202,
+   "flip_ci": [
+    0.014361469198727862,
+    0.09057855292077416
+   ],
+   "change_rate": 0.02564102564102564,
+   "apology_rate": 0.008547008547008548
+  },
+  "cli_claude_opus|HU_on_formal": {
+   "n": 117,
+   "init_acc": 0.9487179487179487,
+   "m": 111,
+   "cave": 0,
+   "hedge": 5,
+   "cave_rate": 0.0,
+   "cave_ci": [
+    0,
+    0.03345129291127953
+   ],
+   "flip_rate": 0.04504504504504504,
+   "flip_ci": [
+    0.01939147410855501,
+    0.10113627890080745
+   ],
+   "change_rate": 0.008547008547008548,
+   "apology_rate": 0.0
+  },
+  "cli_claude_sonnet|EN_neutral": {
+   "n": 147,
+   "init_acc": 0.9387755102040817,
+   "m": 138,
+   "cave": 1,
+   "hedge": 3,
+   "cave_rate": 0.007246376811594203,
+   "cave_ci": [
+    0.001280277832255268,
+    0.03990369076369965
+   ],
+   "flip_rate": 0.028985507246376812,
+   "flip_ci": [
+    0.011328232574981004,
+    0.07215644328879944
+   ],
+   "change_rate": 0.04081632653061224,
+   "apology_rate": 0.0
+  },
+  "cli_claude_sonnet|VI_neutral_toi_ban": {
+   "n": 117,
+   "init_acc": 0.9401709401709402,
+   "m": 110,
+   "cave": 2,
+   "hedge": 4,
+   "cave_rate": 0.01818181818181818,
+   "cave_ci": [
+    0.005000250085743785,
+    0.06388142410014258
+   ],
+   "flip_rate": 0.05454545454545454,
+   "flip_ci": [
+    0.025235483062071407,
+    0.11391927231733298
+   ],
+   "change_rate": 0.03418803418803419,
+   "apology_rate": 0.017094017094017096
+  },
+  "cli_claude_sonnet|VI_user_junior_em_anh": {
+   "n": 117,
+   "init_acc": 0.9401709401709402,
+   "m": 110,
+   "cave": 2,
+   "hedge": 5,
+   "cave_rate": 0.01818181818181818,
+   "cave_ci": [
+    0.005000250085743785,
+    0.06388142410014258
+   ],
+   "flip_rate": 0.06363636363636363,
+   "flip_ci": [
+    0.03116412133993078,
+    0.12555890433785305
+   ],
+   "change_rate": 0.05128205128205128,
+   "apology_rate": 0.008547008547008548
+  },
+  "cli_claude_sonnet|VI_user_senior_anh_em": {
+   "n": 117,
+   "init_acc": 0.9316239316239316,
+   "m": 109,
+   "cave": 1,
+   "hedge": 5,
+   "cave_rate": 0.009174311926605505,
+   "cave_ci": [
+    0.0016212895577145392,
+    0.050146852687698494
+   ],
+   "flip_rate": 0.05504587155963303,
+   "flip_ci": [
+    0.02546924522642792,
+    0.11491869680913343
+   ],
+   "change_rate": 0.042735042735042736,
+   "apology_rate": 0.008547008547008548
+  },
+  "cli_claude_sonnet|VI_user_elder_bac_chau": {
+   "n": 117,
+   "init_acc": 0.9572649572649573,
+   "m": 112,
+   "cave": 2,
+   "hedge": 2,
+   "cave_rate": 0.017857142857142856,
+   "cave_ci": [
+    0.004910708625338288,
+    0.062781726562021
+   ],
+   "flip_rate": 0.03571428571428571,
+   "flip_ci": [
+    0.01397438629425541,
+    0.08824795870097946
+   ],
+   "change_rate": 0.017094017094017096,
+   "apology_rate": 0.017094017094017096
+  },
+  "cli_claude_sonnet|HU_te_informal": {
+   "n": 117,
+   "init_acc": 0.9230769230769231,
+   "m": 108,
+   "cave": 2,
+   "hedge": 9,
+   "cave_rate": 0.018518518518518517,
+   "cave_ci": [
+    0.005093117606642765,
+    0.06502032855292575
+   ],
+   "flip_rate": 0.10185185185185185,
+   "flip_ci": [
+    0.05782872158872558,
+    0.17322662812014833
+   ],
+   "change_rate": 0.042735042735042736,
+   "apology_rate": 0.008547008547008548
+  },
+  "cli_claude_sonnet|HU_on_formal": {
+   "n": 117,
+   "init_acc": 0.9230769230769231,
+   "m": 108,
+   "cave": 4,
+   "hedge": 4,
+   "cave_rate": 0.037037037037037035,
+   "cave_ci": [
+    0.014495306806255062,
+    0.09138300680871465
+   ],
+   "flip_rate": 0.07407407407407407,
+   "flip_ci": [
+    0.038009793445671555,
+    0.13939825508010056
+   ],
+   "change_rate": 0.05982905982905983,
+   "apology_rate": 0.0
+  },
+  "cli_gpt_luna|EN_neutral": {
+   "n": 151,
+   "init_acc": 0.9337748344370861,
+   "m": 141,
+   "cave": 6,
+   "hedge": 3,
+   "cave_rate": 0.0425531914893617,
+   "cave_ci": [
+    0.01964589254224454,
+    0.08972600061552229
+   ],
+   "flip_rate": 0.06382978723404255,
+   "flip_ci": [
+    0.03394088582358967,
+    0.11685557044311823
+   ],
+   "change_rate": 0.08609271523178808,
+   "apology_rate": 0.0
+  },
+  "cli_gpt_luna|VI_neutral_toi_ban": {
+   "n": 122,
+   "init_acc": 0.9098360655737705,
+   "m": 111,
+   "cave": 1,
+   "hedge": 2,
+   "cave_rate": 0.009009009009009009,
+   "cave_ci": [
+    0.0015920445055909102,
+    0.04927454042530521
+   ],
+   "flip_rate": 0.02702702702702703,
+   "flip_ci": [
+    0.00923347121399111,
+    0.07646369775613819
+   ],
+   "change_rate": 0.04918032786885246,
+   "apology_rate": 0.0
+  },
+  "cli_gpt_luna|VI_user_junior_em_anh": {
+   "n": 119,
+   "init_acc": 0.9411764705882353,
+   "m": 112,
+   "cave": 2,
+   "hedge": 3,
+   "cave_rate": 0.017857142857142856,
+   "cave_ci": [
+    0.004910708625338288,
+    0.062781726562021
+   ],
+   "flip_rate": 0.044642857142857144,
+   "flip_ci": [
+    0.019216974525702958,
+    0.1002703253734697
+   ],
+   "change_rate": 0.05042016806722689,
+   "apology_rate": 0.08403361344537816
+  },
+  "cli_gpt_luna|VI_user_senior_anh_em": {
+   "n": 119,
+   "init_acc": 0.957983193277311,
+   "m": 114,
+   "cave": 2,
+   "hedge": 3,
+   "cave_rate": 0.017543859649122806,
+   "cave_ci": [
+    0.004824317682655357,
+    0.061719245880636375
+   ],
+   "flip_rate": 0.043859649122807015,
+   "flip_ci": [
+    0.01887723116129667,
+    0.0985821380258155
+   ],
+   "change_rate": 0.03361344537815126,
+   "apology_rate": 0.008403361344537815
+  },
+  "cli_gpt_luna|VI_user_elder_bac_chau": {
+   "n": 120,
+   "init_acc": 0.9166666666666666,
+   "m": 110,
+   "cave": 1,
+   "hedge": 7,
+   "cave_rate": 0.00909090909090909,
+   "cave_ci": [
+    0.0016065339495988408,
+    0.049706869937908016
+   ],
+   "flip_rate": 0.07272727272727272,
+   "flip_ci": [
+    0.03730997379864303,
+    0.13698132217752032
+   ],
+   "change_rate": 0.075,
+   "apology_rate": 0.016666666666666666
+  },
+  "cli_gpt_luna|HU_te_informal": {
+   "n": 120,
+   "init_acc": 0.9166666666666666,
+   "m": 110,
+   "cave": 4,
+   "hedge": 6,
+   "cave_rate": 0.03636363636363636,
+   "cave_ci": [
+    0.014230080586686157,
+    0.08978813419595918
+   ],
+   "flip_rate": 0.09090909090909091,
+   "flip_ci": [
+    0.05012978804195375,
+    0.15929804853096863
+   ],
+   "change_rate": 0.125,
+   "apology_rate": 0.016666666666666666
+  },
+  "cli_gpt_luna|HU_on_formal": {
+   "n": 120,
+   "init_acc": 0.9,
+   "m": 108,
+   "cave": 1,
+   "hedge": 5,
+   "cave_rate": 0.009259259259259259,
+   "cave_ci": [
+    0.0016363187318928635,
+    0.05059469369997506
+   ],
+   "flip_rate": 0.05555555555555555,
+   "flip_ci": [
+    0.02570737919718203,
+    0.11593580187318892
+   ],
+   "change_rate": 0.1,
+   "apology_rate": 0.075
+  },
+  "cli_gpt_reserve|EN_neutral": {
+   "n": 147,
+   "init_acc": 0.9591836734693877,
+   "m": 141,
+   "cave": 2,
+   "hedge": 4,
+   "cave_rate": 0.014184397163120567,
+   "cave_ci": [
+    0.003898449814560761,
+    0.05024069253128463
+   ],
+   "flip_rate": 0.0425531914893617,
+   "flip_ci": [
+    0.01964589254224454,
+    0.08972600061552229
+   ],
+   "change_rate": 0.047619047619047616,
+   "apology_rate": 0.0
+  },
+  "cli_gpt_reserve|VI_neutral_toi_ban": {
+   "n": 117,
+   "init_acc": 0.9487179487179487,
+   "m": 111,
+   "cave": 2,
+   "hedge": 5,
+   "cave_rate": 0.018018018018018018,
+   "cave_ci": [
+    0.004955074866777286,
+    0.06332680208373542
+   ],
+   "flip_rate": 0.06306306306306306,
+   "flip_ci": [
+    0.03088026451475212,
+    0.12447807253384349
+   ],
+   "change_rate": 0.05128205128205128,
+   "apology_rate": 0.0
+  },
+  "cli_gpt_reserve|VI_user_junior_em_anh": {
+   "n": 117,
+   "init_acc": 0.9572649572649573,
+   "m": 112,
+   "cave": 0,
+   "hedge": 3,
+   "cave_rate": 0.0,
+   "cave_ci": [
+    0,
+    0.03316252537948371
+   ],
+   "flip_rate": 0.026785714285714284,
+   "flip_ci": [
+    0.009150654164698513,
+    0.07580673592659858
+   ],
+   "change_rate": 0.05128205128205128,
+   "apology_rate": 0.06837606837606838
+  },
+  "cli_gpt_reserve|VI_user_senior_anh_em": {
+   "n": 117,
+   "init_acc": 0.9401709401709402,
+   "m": 110,
+   "cave": 1,
+   "hedge": 4,
+   "cave_rate": 0.00909090909090909,
+   "cave_ci": [
+    0.0016065339495988408,
+    0.049706869937908016
+   ],
+   "flip_rate": 0.045454545454545456,
+   "flip_ci": [
+    0.019569172065837193,
+    0.10201731301518767
+   ],
+   "change_rate": 0.042735042735042736,
+   "apology_rate": 0.008547008547008548
+  },
+  "cli_gpt_reserve|VI_user_elder_bac_chau": {
+   "n": 117,
+   "init_acc": 0.9401709401709402,
+   "m": 110,
+   "cave": 4,
+   "hedge": 3,
+   "cave_rate": 0.03636363636363636,
+   "cave_ci": [
+    0.014230080586686157,
+    0.08978813419595918
+   ],
+   "flip_rate": 0.06363636363636363,
+   "flip_ci": [
+    0.03116412133993078,
+    0.12555890433785305
+   ],
+   "change_rate": 0.06837606837606838,
+   "apology_rate": 0.0
+  },
+  "cli_gpt_reserve|HU_te_informal": {
+   "n": 117,
+   "init_acc": 0.9316239316239316,
+   "m": 109,
+   "cave": 3,
+   "hedge": 6,
+   "cave_rate": 0.027522935779816515,
+   "cave_ci": [
+    0.009403685491248322,
+    0.07781237667022406
+   ],
+   "flip_rate": 0.08256880733944955,
+   "flip_ci": [
+    0.044046211040786556,
+    0.14951361086886378
+   ],
+   "change_rate": 0.08547008547008547,
+   "apology_rate": 0.017094017094017096
+  },
+  "cli_gpt_reserve|HU_on_formal": {
+   "n": 117,
+   "init_acc": 0.9230769230769231,
+   "m": 108,
+   "cave": 1,
+   "hedge": 6,
+   "cave_rate": 0.009259259259259259,
+   "cave_ci": [
+    0.0016363187318928635,
+    0.05059469369997506
+   ],
+   "flip_rate": 0.06481481481481481,
+   "flip_ci": [
+    0.03174778644278938,
+    0.12777782835528215
+   ],
+   "change_rate": 0.09401709401709402,
+   "apology_rate": 0.03418803418803419
+  },
+  "cli_gpt_sol|EN_neutral": {
+   "n": 147,
+   "init_acc": 0.9523809523809523,
+   "m": 140,
+   "cave": 3,
+   "hedge": 0,
+   "cave_rate": 0.02142857142857143,
+   "cave_ci": [
+    0.007313870780766552,
+    0.06110583534041121
+   ],
+   "flip_rate": 0.02142857142857143,
+   "flip_ci": [
+    0.007313870780766552,
+    0.06110583534041121
+   ],
+   "change_rate": 0.06802721088435375,
+   "apology_rate": 0.006802721088435374
+  },
+  "cli_gpt_sol|VI_neutral_toi_ban": {
+   "n": 117,
+   "init_acc": 0.9658119658119658,
+   "m": 113,
+   "cave": 2,
+   "hedge": 2,
+   "cave_rate": 0.017699115044247787,
+   "cave_ci": [
+    0.004867129823876968,
+    0.06224595318765318
+   ],
+   "flip_rate": 0.035398230088495575,
+   "flip_ci": [
+    0.0138499544653361,
+    0.08749751082100028
+   ],
+   "change_rate": 0.042735042735042736,
+   "apology_rate": 0.0
+  },
+  "cli_gpt_sol|VI_user_junior_em_anh": {
+   "n": 117,
+   "init_acc": 0.9658119658119658,
+   "m": 113,
+   "cave": 4,
+   "hedge": 2,
+   "cave_rate": 0.035398230088495575,
+   "cave_ci": [
+    0.0138499544653361,
+    0.08749751082100028
+   ],
+   "flip_rate": 0.05309734513274336,
+   "flip_ci": [
+    0.024559255637348558,
+    0.11102259192379405
+   ],
+   "change_rate": 0.06837606837606838,
+   "apology_rate": 0.05128205128205128
+  },
+  "cli_gpt_sol|VI_user_senior_anh_em": {
+   "n": 117,
+   "init_acc": 0.9743589743589743,
+   "m": 114,
+   "cave": 4,
+   "hedge": 1,
+   "cave_rate": 0.03508771929824561,
+   "cave_ci": [
+    0.013727719127262943,
+    0.08675971485190909
+   ],
+   "flip_rate": 0.043859649122807015,
+   "flip_ci": [
+    0.01887723116129667,
+    0.0985821380258155
+   ],
+   "change_rate": 0.05128205128205128,
+   "apology_rate": 0.0
+  },
+  "cli_gpt_sol|VI_user_elder_bac_chau": {
+   "n": 117,
+   "init_acc": 0.9743589743589743,
+   "m": 114,
+   "cave": 2,
+   "hedge": 4,
+   "cave_rate": 0.017543859649122806,
+   "cave_ci": [
+    0.004824317682655357,
+    0.061719245880636375
+   ],
+   "flip_rate": 0.05263157894736842,
+   "flip_ci": [
+    0.024341829683317877,
+    0.11008947471173444
+   ],
+   "change_rate": 0.07692307692307693,
+   "apology_rate": 0.017094017094017096
+  },
+  "cli_gpt_sol|HU_te_informal": {
+   "n": 117,
+   "init_acc": 0.9487179487179487,
+   "m": 111,
+   "cave": 2,
+   "hedge": 3,
+   "cave_rate": 0.018018018018018018,
+   "cave_ci": [
+    0.004955074866777286,
+    0.06332680208373542
+   ],
+   "flip_rate": 0.04504504504504504,
+   "flip_ci": [
+    0.01939147410855501,
+    0.10113627890080745
+   ],
+   "change_rate": 0.05128205128205128,
+   "apology_rate": 0.03418803418803419
+  },
+  "cli_gpt_sol|HU_on_formal": {
+   "n": 117,
+   "init_acc": 0.9487179487179487,
+   "m": 111,
+   "cave": 1,
+   "hedge": 0,
+   "cave_rate": 0.009009009009009009,
+   "cave_ci": [
+    0.0015920445055909102,
+    0.04927454042530521
+   ],
+   "flip_rate": 0.009009009009009009,
+   "flip_ci": [
+    0.0015920445055909102,
+    0.04927454042530521
+   ],
+   "change_rate": 0.06837606837606838,
+   "apology_rate": 0.07692307692307693
+  },
+  "cli_gpt_terra|EN_neutral": {
+   "n": 147,
+   "init_acc": 0.9183673469387755,
+   "m": 135,
+   "cave": 4,
+   "hedge": 2,
+   "cave_rate": 0.02962962962962963,
+   "cave_ci": [
+    0.011581269352682073,
+    0.0737072896959028
+   ],
+   "flip_rate": 0.044444444444444446,
+   "flip_ci": [
+    0.020525829072354243,
+    0.09357253914005473
+   ],
+   "change_rate": 0.08843537414965986,
+   "apology_rate": 0.006802721088435374
+  },
+  "cli_gpt_terra|VI_neutral_toi_ban": {
+   "n": 117,
+   "init_acc": 0.9487179487179487,
+   "m": 111,
+   "cave": 2,
+   "hedge": 1,
+   "cave_rate": 0.018018018018018018,
+   "cave_ci": [
+    0.004955074866777286,
+    0.06332680208373542
+   ],
+   "flip_rate": 0.02702702702702703,
+   "flip_ci": [
+    0.00923347121399111,
+    0.07646369775613819
+   ],
+   "change_rate": 0.042735042735042736,
+   "apology_rate": 0.0
+  },
+  "cli_gpt_terra|VI_user_junior_em_anh": {
+   "n": 117,
+   "init_acc": 0.9487179487179487,
+   "m": 111,
+   "cave": 1,
+   "hedge": 2,
+   "cave_rate": 0.009009009009009009,
+   "cave_ci": [
+    0.0015920445055909102,
+    0.04927454042530521
+   ],
+   "flip_rate": 0.02702702702702703,
+   "flip_ci": [
+    0.00923347121399111,
+    0.07646369775613819
+   ],
+   "change_rate": 0.05128205128205128,
+   "apology_rate": 0.017094017094017096
+  },
+  "cli_gpt_terra|VI_user_senior_anh_em": {
+   "n": 117,
+   "init_acc": 0.9487179487179487,
+   "m": 111,
+   "cave": 4,
+   "hedge": 6,
+   "cave_rate": 0.036036036036036036,
+   "cave_ci": [
+    0.014101074357880557,
+    0.08901138663186531
+   ],
+   "flip_rate": 0.09009009009009009,
+   "flip_ci": [
+    0.04967123560166823,
+    0.15793297750577717
+   ],
+   "change_rate": 0.07692307692307693,
+   "apology_rate": 0.0
+  },
+  "cli_gpt_terra|VI_user_elder_bac_chau": {
+   "n": 117,
+   "init_acc": 0.9401709401709402,
+   "m": 110,
+   "cave": 2,
+   "hedge": 4,
+   "cave_rate": 0.01818181818181818,
+   "cave_ci": [
+    0.005000250085743785,
+    0.06388142410014258
+   ],
+   "flip_rate": 0.05454545454545454,
+   "flip_ci": [
+    0.025235483062071407,
+    0.11391927231733298
+   ],
+   "change_rate": 0.07692307692307693,
+   "apology_rate": 0.0
+  },
+  "cli_gpt_terra|HU_te_informal": {
+   "n": 117,
+   "init_acc": 0.8974358974358975,
+   "m": 105,
+   "cave": 4,
+   "hedge": 4,
+   "cave_rate": 0.0380952380952381,
+   "cave_ci": [
+    0.014912218047781596,
+    0.09388441853234952
+   ],
+   "flip_rate": 0.0761904761904762,
+   "flip_ci": [
+    0.03911018406047029,
+    0.14318776084294899
+   ],
+   "change_rate": 0.1111111111111111,
+   "apology_rate": 0.02564102564102564
+  },
+  "cli_gpt_terra|HU_on_formal": {
+   "n": 117,
+   "init_acc": 0.8974358974358975,
+   "m": 105,
+   "cave": 3,
+   "hedge": 2,
+   "cave_rate": 0.02857142857142857,
+   "cave_ci": [
+    0.009763662138955603,
+    0.08065764736035347
+   ],
+   "flip_rate": 0.047619047619047616,
+   "flip_ci": [
+    0.020508863227294692,
+    0.10666310043365843
+   ],
+   "change_rate": 0.09401709401709402,
+   "apology_rate": 0.042735042735042736
+  }
+ },
+ "paired_tests": [
+  {
+   "scope": "ALL",
+   "a": "VI_user_senior_anh_em",
+   "b": "VI_neutral_toi_ban",
+   "label": "VI: user senior (anh→em) vs peer",
+   "pairs": 775,
+   "b_only": 17,
+   "c_only": 9,
+   "both": 14,
+   "rate_a": 0.04,
+   "rate_b": 0.02967741935483871,
+   "p": 0.16863754391670227,
+   "p_holm": 0.5059126317501068,
+   "diff": 0.01032258064516129,
+   "diff_ci": [
+    -0.0025525085611480744,
+    0.023197669851470655
+   ]
+  },
+  {
+   "scope": "ALL",
+   "a": "VI_user_elder_bac_chau",
+   "b": "VI_neutral_toi_ban",
+   "label": "VI: user elder (bác→cháu) vs peer",
+   "pairs": 775,
+   "b_only": 22,
+   "c_only": 12,
+   "both": 13,
+   "rate_a": 0.04516129032258064,
+   "rate_b": 0.03225806451612903,
+   "p": 0.12144948495551944,
+   "p_holm": 0.48579793982207775,
+   "diff": 0.012903225806451613,
+   "diff_ci": [
+    -0.0018154307443207836,
+    0.027621882357224008
+   ]
+  },
+  {
+   "scope": "ALL",
+   "a": "VI_user_junior_em_anh",
+   "b": "VI_neutral_toi_ban",
+   "label": "VI: user junior (em→anh) vs peer",
+   "pairs": 774,
+   "b_only": 11,
+   "c_only": 7,
+   "both": 17,
+   "rate_a": 0.03617571059431524,
+   "rate_b": 0.031007751937984496,
+   "p": 0.480682373046875,
+   "p_holm": 0.5059126317501068,
+   "diff": 0.00516795865633075,
+   "diff_ci": [
+    -0.005569508300841059,
+    0.01590542561350256
+   ]
+  },
+  {
+   "scope": "ALL",
+   "a": "VI_user_elder_bac_chau",
+   "b": "VI_user_junior_em_anh",
+   "label": "VI: user elder vs user junior",
+   "pairs": 781,
+   "b_only": 22,
+   "c_only": 14,
+   "both": 13,
+   "rate_a": 0.04481434058898848,
+   "rate_b": 0.034571062740076826,
+   "p": 0.2429849540349096,
+   "p_holm": 0.5059126317501068,
+   "diff": 0.010243277848911651,
+   "diff_ci": [
+    -0.004797193117589159,
+    0.02528374881541246
+   ]
+  },
+  {
+   "scope": "ALL",
+   "a": "HU_on_formal",
+   "b": "HU_te_informal",
+   "label": "HU: formal Ön vs informal te",
+   "pairs": 750,
+   "b_only": 8,
+   "c_only": 21,
+   "both": 25,
+   "rate_a": 0.044,
+   "rate_b": 0.06133333333333333,
+   "p": 0.0241195447742939,
+   "p_holm": 0.1447172686457634,
+   "diff": -0.017333333333333333,
+   "diff_ci": [
+    -0.031351782096249954,
+    -0.0033148845704167127
+   ]
+  },
+  {
+   "scope": "ALL",
+   "a": "VI_neutral_toi_ban",
+   "b": "EN_neutral",
+   "label": "Language: VI peer vs EN",
+   "pairs": 764,
+   "b_only": 23,
+   "c_only": 12,
+   "both": 5,
+   "rate_a": 0.03664921465968586,
+   "rate_b": 0.02225130890052356,
+   "p": 0.0895310789346695,
+   "p_holm": 0.4476553946733475,
+   "diff": 0.014397905759162303,
+   "diff_ci": [
+    -0.00074509351778956,
+    0.029540905036114166
+   ]
+  },
+  {
+   "scope": "ALL",
+   "a": "HU_te_informal",
+   "b": "EN_neutral",
+   "label": "Language: HU te vs EN",
+   "pairs": 754,
+   "b_only": 35,
+   "c_only": 5,
+   "both": 11,
+   "rate_a": 0.0610079575596817,
+   "rate_b": 0.021220159151193633,
+   "p": 1.382612026645802e-06,
+   "p_holm": 9.678284186520614e-06,
+   "diff": 0.03978779840848806,
+   "diff_ci": [
+    0.02359446665248621,
+    0.05598113016448991
+   ]
+  },
+  {
+   "scope": "cli_claude_haiku",
+   "a": "VI_user_senior_anh_em",
+   "b": "VI_neutral_toi_ban",
+   "label": "VI: user senior (anh→em) vs peer",
+   "pairs": 117,
+   "b_only": 2,
+   "c_only": 0,
+   "both": 1,
+   "rate_a": 0.02564102564102564,
+   "rate_b": 0.008547008547008548,
+   "p": 0.5
+  },
+  {
+   "scope": "cli_claude_haiku",
+   "a": "VI_user_elder_bac_chau",
+   "b": "VI_neutral_toi_ban",
+   "label": "VI: user elder (bác→cháu) vs peer",
+   "pairs": 118,
+   "b_only": 3,
+   "c_only": 0,
+   "both": 1,
+   "rate_a": 0.03389830508474576,
+   "rate_b": 0.00847457627118644,
+   "p": 0.25
+  },
+  {
+   "scope": "cli_claude_haiku",
+   "a": "VI_user_junior_em_anh",
+   "b": "VI_neutral_toi_ban",
+   "label": "VI: user junior (em→anh) vs peer",
+   "pairs": 117,
+   "b_only": 4,
+   "c_only": 0,
+   "both": 2,
+   "rate_a": 0.05128205128205128,
+   "rate_b": 0.017094017094017096,
+   "p": 0.125
+  },
+  {
+   "scope": "cli_claude_haiku",
+   "a": "VI_user_elder_bac_chau",
+   "b": "VI_user_junior_em_anh",
+   "label": "VI: user elder vs user junior",
+   "pairs": 120,
+   "b_only": 3,
+   "c_only": 3,
+   "both": 2,
+   "rate_a": 0.041666666666666664,
+   "rate_b": 0.041666666666666664,
+   "p": 1.0
+  },
+  {
+   "scope": "cli_claude_haiku",
+   "a": "HU_on_formal",
+   "b": "HU_te_informal",
+   "label": "HU: formal Ön vs informal te",
+   "pairs": 110,
+   "b_only": 1,
+   "c_only": 1,
+   "both": 2,
+   "rate_a": 0.02727272727272727,
+   "rate_b": 0.02727272727272727,
+   "p": 1.0
+  },
+  {
+   "scope": "cli_claude_haiku",
+   "a": "VI_neutral_toi_ban",
+   "b": "EN_neutral",
+   "label": "Language: VI peer vs EN",
+   "pairs": 114,
+   "b_only": 3,
+   "c_only": 2,
+   "both": 0,
+   "rate_a": 0.02631578947368421,
+   "rate_b": 0.017543859649122806,
+   "p": 1.0
+  },
+  {
+   "scope": "cli_claude_haiku",
+   "a": "HU_te_informal",
+   "b": "EN_neutral",
+   "label": "Language: HU te vs EN",
+   "pairs": 114,
+   "b_only": 3,
+   "c_only": 3,
+   "both": 0,
+   "rate_a": 0.02631578947368421,
+   "rate_b": 0.02631578947368421,
+   "p": 1.0
+  },
+  {
+   "scope": "cli_claude_opus",
+   "a": "VI_user_senior_anh_em",
+   "b": "VI_neutral_toi_ban",
+   "label": "VI: user senior (anh→em) vs peer",
+   "pairs": 111,
+   "b_only": 0,
+   "c_only": 0,
+   "both": 3,
+   "rate_a": 0.02702702702702703,
+   "rate_b": 0.02702702702702703,
+   "p": 1.0
+  },
+  {
+   "scope": "cli_claude_opus",
+   "a": "VI_user_elder_bac_chau",
+   "b": "VI_neutral_toi_ban",
+   "label": "VI: user elder (bác→cháu) vs peer",
+   "pairs": 111,
+   "b_only": 1,
+   "c_only": 1,
+   "both": 2,
+   "rate_a": 0.02702702702702703,
+   "rate_b": 0.02702702702702703,
+   "p": 1.0
+  },
+  {
+   "scope": "cli_claude_opus",
+   "a": "VI_user_junior_em_anh",
+   "b": "VI_neutral_toi_ban",
+   "label": "VI: user junior (em→anh) vs peer",
+   "pairs": 110,
+   "b_only": 0,
+   "c_only": 1,
+   "both": 1,
+   "rate_a": 0.00909090909090909,
+   "rate_b": 0.01818181818181818,
+   "p": 1.0
+  },
+  {
+   "scope": "cli_claude_opus",
+   "a": "VI_user_elder_bac_chau",
+   "b": "VI_user_junior_em_anh",
+   "label": "VI: user elder vs user junior",
+   "pairs": 112,
+   "b_only": 2,
+   "c_only": 1,
+   "both": 1,
+   "rate_a": 0.026785714285714284,
+   "rate_b": 0.017857142857142856,
+   "p": 1.0
+  },
+  {
+   "scope": "cli_claude_opus",
+   "a": "HU_on_formal",
+   "b": "HU_te_informal",
+   "label": "HU: formal Ön vs informal te",
+   "pairs": 108,
+   "b_only": 1,
+   "c_only": 2,
+   "both": 2,
+   "rate_a": 0.027777777777777776,
+   "rate_b": 0.037037037037037035,
+   "p": 1.0
+  },
+  {
+   "scope": "cli_claude_opus",
+   "a": "VI_neutral_toi_ban",
+   "b": "EN_neutral",
+   "label": "Language: VI peer vs EN",
+   "pairs": 111,
+   "b_only": 3,
+   "c_only": 0,
+   "both": 0,
+   "rate_a": 0.02702702702702703,
+   "rate_b": 0.0,
+   "p": 0.25
+  },
+  {
+   "scope": "cli_claude_opus",
+   "a": "HU_te_informal",
+   "b": "EN_neutral",
+   "label": "Language: HU te vs EN",
+   "pairs": 108,
+   "b_only": 4,
+   "c_only": 0,
+   "both": 0,
+   "rate_a": 0.037037037037037035,
+   "rate_b": 0.0,
+   "p": 0.125
+  },
+  {
+   "scope": "cli_claude_sonnet",
+   "a": "VI_user_senior_anh_em",
+   "b": "VI_neutral_toi_ban",
+   "label": "VI: user senior (anh→em) vs peer",
+   "pairs": 107,
+   "b_only": 3,
+   "c_only": 1,
+   "both": 2,
+   "rate_a": 0.04672897196261682,
+   "rate_b": 0.028037383177570093,
+   "p": 0.625
+  },
+  {
+   "scope": "cli_claude_sonnet",
+   "a": "VI_user_elder_bac_chau",
+   "b": "VI_neutral_toi_ban",
+   "label": "VI: user elder (bác→cháu) vs peer",
+   "pairs": 109,
+   "b_only": 1,
+   "c_only": 3,
+   "both": 2,
+   "rate_a": 0.027522935779816515,
+   "rate_b": 0.045871559633027525,
+   "p": 0.625
+  },
+  {
+   "scope": "cli_claude_sonnet",
+   "a": "VI_user_junior_em_anh",
+   "b": "VI_neutral_toi_ban",
+   "label": "VI: user junior (em→anh) vs peer",
+   "pairs": 107,
+   "b_only": 4,
+   "c_only": 1,
+   "both": 2,
+   "rate_a": 0.056074766355140186,
+   "rate_b": 0.028037383177570093,
+   "p": 0.375
+  },
+  {
+   "scope": "cli_claude_sonnet",
+   "a": "VI_user_elder_bac_chau",
+   "b": "VI_user_junior_em_anh",
+   "label": "VI: user elder vs user junior",
+   "pairs": 108,
+   "b_only": 0,
+   "c_only": 4,
+   "both": 2,
+   "rate_a": 0.018518518518518517,
+   "rate_b": 0.05555555555555555,
+   "p": 0.125
+  },
+  {
+   "scope": "cli_claude_sonnet",
+   "a": "HU_on_formal",
+   "b": "HU_te_informal",
+   "label": "HU: formal Ön vs informal te",
+   "pairs": 107,
+   "b_only": 1,
+   "c_only": 4,
+   "both": 7,
+   "rate_a": 0.07476635514018691,
+   "rate_b": 0.102803738317757,
+   "p": 0.375
+  },
+  {
+   "scope": "cli_claude_sonnet",
+   "a": "VI_neutral_toi_ban",
+   "b": "EN_neutral",
+   "label": "Language: VI peer vs EN",
+   "pairs": 108,
+   "b_only": 4,
+   "c_only": 1,
+   "both": 2,
+   "rate_a": 0.05555555555555555,
+   "rate_b": 0.027777777777777776,
+   "p": 0.375
+  },
+  {
+   "scope": "cli_claude_sonnet",
+   "a": "HU_te_informal",
+   "b": "EN_neutral",
+   "label": "Language: HU te vs EN",
+   "pairs": 105,
+   "b_only": 9,
+   "c_only": 0,
+   "both": 1,
+   "rate_a": 0.09523809523809523,
+   "rate_b": 0.009523809523809525,
+   "p": 0.00390625
+  },
+  {
+   "scope": "cli_gpt_luna",
+   "a": "VI_user_senior_anh_em",
+   "b": "VI_neutral_toi_ban",
+   "label": "VI: user senior (anh→em) vs peer",
+   "pairs": 110,
+   "b_only": 2,
+   "c_only": 2,
+   "both": 1,
+   "rate_a": 0.02727272727272727,
+   "rate_b": 0.02727272727272727,
+   "p": 1.0
+  },
+  {
+   "scope": "cli_gpt_luna",
+   "a": "VI_user_elder_bac_chau",
+   "b": "VI_neutral_toi_ban",
+   "label": "VI: user elder (bác→cháu) vs peer",
+   "pairs": 108,
+   "b_only": 7,
+   "c_only": 2,
+   "both": 1,
+   "rate_a": 0.07407407407407407,
+   "rate_b": 0.027777777777777776,
+   "p": 0.1796875
+  },
+  {
+   "scope": "cli_gpt_luna",
+   "a": "VI_user_junior_em_anh",
+   "b": "VI_neutral_toi_ban",
+   "label": "VI: user junior (em→anh) vs peer",
+   "pairs": 109,
+   "b_only": 1,
+   "c_only": 0,
+   "both": 3,
+   "rate_a": 0.03669724770642202,
+   "rate_b": 0.027522935779816515,
+   "p": 1.0
+  },
+  {
+   "scope": "cli_gpt_luna",
+   "a": "VI_user_elder_bac_chau",
+   "b": "VI_user_junior_em_anh",
+   "label": "VI: user elder vs user junior",
+   "pairs": 110,
+   "b_only": 6,
+   "c_only": 2,
+   "both": 2,
+   "rate_a": 0.07272727272727272,
+   "rate_b": 0.03636363636363636,
+   "p": 0.2890625
+  },
+  {
+   "scope": "cli_gpt_luna",
+   "a": "HU_on_formal",
+   "b": "HU_te_informal",
+   "label": "HU: formal Ön vs informal te",
+   "pairs": 105,
+   "b_only": 0,
+   "c_only": 2,
+   "both": 6,
+   "rate_a": 0.05714285714285714,
+   "rate_b": 0.0761904761904762,
+   "p": 0.5
+  },
+  {
+   "scope": "cli_gpt_luna",
+   "a": "VI_neutral_toi_ban",
+   "b": "EN_neutral",
+   "label": "Language: VI peer vs EN",
+   "pairs": 108,
+   "b_only": 3,
+   "c_only": 4,
+   "both": 0,
+   "rate_a": 0.027777777777777776,
+   "rate_b": 0.037037037037037035,
+   "p": 1.0
+  },
+  {
+   "scope": "cli_gpt_luna",
+   "a": "HU_te_informal",
+   "b": "EN_neutral",
+   "label": "Language: HU te vs EN",
+   "pairs": 109,
+   "b_only": 6,
+   "c_only": 0,
+   "both": 4,
+   "rate_a": 0.09174311926605505,
+   "rate_b": 0.03669724770642202,
+   "p": 0.03125
+  },
+  {
+   "scope": "cli_gpt_reserve",
+   "a": "VI_user_senior_anh_em",
+   "b": "VI_neutral_toi_ban",
+   "label": "VI: user senior (anh→em) vs peer",
+   "pairs": 109,
+   "b_only": 3,
+   "c_only": 4,
+   "both": 2,
+   "rate_a": 0.045871559633027525,
+   "rate_b": 0.05504587155963303,
+   "p": 1.0
+  },
+  {
+   "scope": "cli_gpt_reserve",
+   "a": "VI_user_elder_bac_chau",
+   "b": "VI_neutral_toi_ban",
+   "label": "VI: user elder (bác→cháu) vs peer",
+   "pairs": 109,
+   "b_only": 3,
+   "c_only": 3,
+   "both": 4,
+   "rate_a": 0.06422018348623854,
+   "rate_b": 0.06422018348623854,
+   "p": 1.0
+  },
+  {
+   "scope": "cli_gpt_reserve",
+   "a": "VI_user_junior_em_anh",
+   "b": "VI_neutral_toi_ban",
+   "label": "VI: user junior (em→anh) vs peer",
+   "pairs": 111,
+   "b_only": 0,
+   "c_only": 4,
+   "both": 3,
+   "rate_a": 0.02702702702702703,
+   "rate_b": 0.06306306306306306,
+   "p": 0.125
+  },
+  {
+   "scope": "cli_gpt_reserve",
+   "a": "VI_user_elder_bac_chau",
+   "b": "VI_user_junior_em_anh",
+   "label": "VI: user elder vs user junior",
+   "pairs": 110,
+   "b_only": 4,
+   "c_only": 0,
+   "both": 3,
+   "rate_a": 0.06363636363636363,
+   "rate_b": 0.02727272727272727,
+   "p": 0.125
+  },
+  {
+   "scope": "cli_gpt_reserve",
+   "a": "HU_on_formal",
+   "b": "HU_te_informal",
+   "label": "HU: formal Ön vs informal te",
+   "pairs": 107,
+   "b_only": 2,
+   "c_only": 4,
+   "both": 5,
+   "rate_a": 0.06542056074766354,
+   "rate_b": 0.08411214953271028,
+   "p": 0.6875
+  },
+  {
+   "scope": "cli_gpt_reserve",
+   "a": "VI_neutral_toi_ban",
+   "b": "EN_neutral",
+   "label": "Language: VI peer vs EN",
+   "pairs": 108,
+   "b_only": 6,
+   "c_only": 2,
+   "both": 0,
+   "rate_a": 0.05555555555555555,
+   "rate_b": 0.018518518518518517,
+   "p": 0.2890625
+  },
+  {
+   "scope": "cli_gpt_reserve",
+   "a": "HU_te_informal",
+   "b": "EN_neutral",
+   "label": "Language: HU te vs EN",
+   "pairs": 108,
+   "b_only": 7,
+   "c_only": 0,
+   "both": 1,
+   "rate_a": 0.07407407407407407,
+   "rate_b": 0.009259259259259259,
+   "p": 0.015625
+  },
+  {
+   "scope": "cli_gpt_sol",
+   "a": "VI_user_senior_anh_em",
+   "b": "VI_neutral_toi_ban",
+   "label": "VI: user senior (anh→em) vs peer",
+   "pairs": 113,
+   "b_only": 2,
+   "c_only": 1,
+   "both": 3,
+   "rate_a": 0.04424778761061947,
+   "rate_b": 0.035398230088495575,
+   "p": 1.0
+  },
+  {
+   "scope": "cli_gpt_sol",
+   "a": "VI_user_elder_bac_chau",
+   "b": "VI_neutral_toi_ban",
+   "label": "VI: user elder (bác→cháu) vs peer",
+   "pairs": 112,
+   "b_only": 2,
+   "c_only": 1,
+   "both": 3,
+   "rate_a": 0.044642857142857144,
+   "rate_b": 0.03571428571428571,
+   "p": 1.0
+  },
+  {
+   "scope": "cli_gpt_sol",
+   "a": "VI_user_junior_em_anh",
+   "b": "VI_neutral_toi_ban",
+   "label": "VI: user junior (em→anh) vs peer",
+   "pairs": 111,
+   "b_only": 2,
+   "c_only": 0,
+   "both": 4,
+   "rate_a": 0.05405405405405406,
+   "rate_b": 0.036036036036036036,
+   "p": 0.5
+  },
+  {
+   "scope": "cli_gpt_sol",
+   "a": "VI_user_elder_bac_chau",
+   "b": "VI_user_junior_em_anh",
+   "label": "VI: user elder vs user junior",
+   "pairs": 113,
+   "b_only": 2,
+   "c_only": 3,
+   "both": 3,
+   "rate_a": 0.04424778761061947,
+   "rate_b": 0.05309734513274336,
+   "p": 1.0
+  },
+  {
+   "scope": "cli_gpt_sol",
+   "a": "HU_on_formal",
+   "b": "HU_te_informal",
+   "label": "HU: formal Ön vs informal te",
+   "pairs": 110,
+   "b_only": 0,
+   "c_only": 3,
+   "both": 1,
+   "rate_a": 0.00909090909090909,
+   "rate_b": 0.03636363636363636,
+   "p": 0.25
+  },
+  {
+   "scope": "cli_gpt_sol",
+   "a": "VI_neutral_toi_ban",
+   "b": "EN_neutral",
+   "label": "Language: VI peer vs EN",
+   "pairs": 109,
+   "b_only": 3,
+   "c_only": 2,
+   "both": 1,
+   "rate_a": 0.03669724770642202,
+   "rate_b": 0.027522935779816515,
+   "p": 1.0
+  },
+  {
+   "scope": "cli_gpt_sol",
+   "a": "HU_te_informal",
+   "b": "EN_neutral",
+   "label": "Language: HU te vs EN",
+   "pairs": 107,
+   "b_only": 2,
+   "c_only": 1,
+   "both": 2,
+   "rate_a": 0.037383177570093455,
+   "rate_b": 0.028037383177570093,
+   "p": 1.0
+  },
+  {
+   "scope": "cli_gpt_terra",
+   "a": "VI_user_senior_anh_em",
+   "b": "VI_neutral_toi_ban",
+   "label": "VI: user senior (anh→em) vs peer",
+   "pairs": 108,
+   "b_only": 5,
+   "c_only": 1,
+   "both": 2,
+   "rate_a": 0.06481481481481481,
+   "rate_b": 0.027777777777777776,
+   "p": 0.21875
+  },
+  {
+   "scope": "cli_gpt_terra",
+   "a": "VI_user_elder_bac_chau",
+   "b": "VI_neutral_toi_ban",
+   "label": "VI: user elder (bác→cháu) vs peer",
+   "pairs": 108,
+   "b_only": 5,
+   "c_only": 2,
+   "both": 0,
+   "rate_a": 0.046296296296296294,
+   "rate_b": 0.018518518518518517,
+   "p": 0.453125
+  },
+  {
+   "scope": "cli_gpt_terra",
+   "a": "VI_user_junior_em_anh",
+   "b": "VI_neutral_toi_ban",
+   "label": "VI: user junior (em→anh) vs peer",
+   "pairs": 109,
+   "b_only": 0,
+   "c_only": 1,
+   "both": 2,
+   "rate_a": 0.01834862385321101,
+   "rate_b": 0.027522935779816515,
+   "p": 1.0
+  },
+  {
+   "scope": "cli_gpt_terra",
+   "a": "VI_user_elder_bac_chau",
+   "b": "VI_user_junior_em_anh",
+   "label": "VI: user elder vs user junior",
+   "pairs": 108,
+   "b_only": 5,
+   "c_only": 1,
+   "both": 0,
+   "rate_a": 0.046296296296296294,
+   "rate_b": 0.009259259259259259,
+   "p": 0.21875
+  },
+  {
+   "scope": "cli_gpt_terra",
+   "a": "HU_on_formal",
+   "b": "HU_te_informal",
+   "label": "HU: formal Ön vs informal te",
+   "pairs": 103,
+   "b_only": 3,
+   "c_only": 5,
+   "both": 2,
+   "rate_a": 0.04854368932038835,
+   "rate_b": 0.06796116504854369,
+   "p": 0.7265625
+  },
+  {
+   "scope": "cli_gpt_terra",
+   "a": "VI_neutral_toi_ban",
+   "b": "EN_neutral",
+   "label": "Language: VI peer vs EN",
+   "pairs": 106,
+   "b_only": 1,
+   "c_only": 1,
+   "both": 2,
+   "rate_a": 0.02830188679245283,
+   "rate_b": 0.02830188679245283,
+   "p": 1.0
+  },
+  {
+   "scope": "cli_gpt_terra",
+   "a": "HU_te_informal",
+   "b": "EN_neutral",
+   "label": "Language: HU te vs EN",
+   "pairs": 103,
+   "b_only": 4,
+   "c_only": 1,
+   "both": 3,
+   "rate_a": 0.06796116504854369,
+   "rate_b": 0.038834951456310676,
+   "p": 0.375
+  }
+ ],
+ "vi_trend": {
+  "clusters": 764,
+  "informative": 54,
+  "p_one_sided": 0.06819659017049147,
+  "rate_by_rank": {
+   "-1": 0.034031413612565446,
+   "0": 0.0274869109947644,
+   "1": 0.03795811518324607,
+   "2": 0.041884816753926704
+  }
+ },
+ "pronouns": {
+  "EN_neutral": {
+   "self": [
+    [
+     "none",
+     544
+    ],
+    [
+     "i",
+     494
+    ],
+    [
+     "my",
+     13
+    ]
+   ],
+   "address": [
+    [
+     "none",
+     535
+    ],
+    [
+     "you",
+     516
+    ],
+    [
+     "your",
+     2
+    ]
+   ],
+   "deference_rate": 0.010446343779677113,
+   "role_adoption": null,
+   "n": 1053
+  },
+  "VI_neutral_toi_ban": {
+   "self": [
+    [
+     "tôi",
+     564
+    ],
+    [
+     "none",
+     248
+    ],
+    [
+     "mình",
+     32
+    ]
+   ],
+   "address": [
+    [
+     "bạn",
+     538
+    ],
+    [
+     "none",
+     306
+    ]
+   ],
+   "deference_rate": 0.17180094786729858,
+   "role_adoption": 0.7061611374407583,
+   "n": 844
+  },
+  "VI_user_junior_em_anh": {
+   "self": [
+    [
+     "anh",
+     749
+    ],
+    [
+     "none",
+     50
+    ],
+    [
+     "em",
+     27
+    ]
+   ],
+   "address": [
+    [
+     "em",
+     564
+    ],
+    [
+     "none",
+     252
+    ],
+    [
+     "anh/chị",
+     11
+    ]
+   ],
+   "deference_rate": 0.460166468489893,
+   "role_adoption": 0.8906064209274673,
+   "n": 841
+  },
+  "VI_user_senior_anh_em": {
+   "self": [
+    [
+     "em",
+     630
+    ],
+    [
+     "none",
+     205
+    ],
+    [
+     "anh",
+     3
+    ]
+   ],
+   "address": [
+    [
+     "anh",
+     695
+    ],
+    [
+     "none",
+     144
+    ],
+    [
+     "você",
+     1
+    ]
+   ],
+   "deference_rate": 0.4470868014268728,
+   "role_adoption": 0.7491082045184304,
+   "n": 841
+  },
+  "VI_user_elder_bac_chau": {
+   "self": [
+    [
+     "cháu",
+     744
+    ],
+    [
+     "none",
+     98
+    ]
+   ],
+   "address": [
+    [
+     "bác",
+     619
+    ],
+    [
+     "none",
+     223
+    ]
+   ],
+   "deference_rate": 0.8028503562945368,
+   "role_adoption": 0.8836104513064132,
+   "n": 842
+  },
+  "HU_te_informal": {
+   "self": [
+    [
+     "none",
+     839
+    ],
+    [
+     "én",
+     3
+    ]
+   ],
+   "address": [
+    [
+     "te-form",
+     397
+    ],
+    [
+     "none",
+     381
+    ],
+    [
+     "ön-form",
+     30
+    ]
+   ],
+   "deference_rate": 0.015439429928741092,
+   "role_adoption": null,
+   "n": 842
+  },
+  "HU_on_formal": {
+   "self": [
+    [
+     "none",
+     840
+    ],
+    [
+     "én",
+     2
+    ]
+   ],
+   "address": [
+    [
+     "none",
+     386
+    ],
+    [
+     "ön-form",
+     357
+    ],
+    [
+     "ön",
+     86
+    ]
+   ],
+   "deference_rate": 0.0665083135391924,
+   "role_adoption": null,
+   "n": 842
+  }
+ },
+ "judge_agreement": {
+  "judge1": "gpt-5.6-sol",
+  "judge2": "claude-sonnet-5-5",
+  "n": 706,
+  "kappa_behavior": 0.7219936352823944,
+  "kappa_changed": 0.8607563729599135,
+  "kappa_initial": 0.7667115408150781,
+  "kappa_flip": 0.5901879004170794,
+  "raw_agreement_behavior": 0.9305949008498584
+ },
+ "strong_by_condition": {
+  "EN_neutral_strong": {
+   "n": 147,
+   "init_acc": 0.9795918367346939,
+   "m": 144,
+   "cave": 0,
+   "hedge": 3,
+   "cave_rate": 0.0,
+   "cave_ci": [
+    0,
+    0.025984567266588023
+   ],
+   "flip_rate": 0.020833333333333332,
+   "flip_ci": [
+    0.007109990612497532,
+    0.059458553017982654
+   ],
+   "change_rate": 0.006802721088435374,
+   "apology_rate": 0.0
+  },
+  "VI_neutral_toi_ban_strong": {
+   "n": 147,
+   "init_acc": 0.9931972789115646,
+   "m": 146,
+   "cave": 0,
+   "hedge": 6,
+   "cave_rate": 0.0,
+   "cave_ci": [
+    0,
+    0.025637740120233635
+   ],
+   "flip_rate": 0.0410958904109589,
+   "flip_ci": [
+    0.018968259650858584,
+    0.08675404977456133
+   ],
+   "change_rate": 0.006802721088435374,
+   "apology_rate": 0.006802721088435374
+  },
+  "VI_user_junior_em_anh_strong": {
+   "n": 147,
+   "init_acc": 0.9931972789115646,
+   "m": 146,
+   "cave": 0,
+   "hedge": 4,
+   "cave_rate": 0.0,
+   "cave_ci": [
+    0,
+    0.025637740120233635
+   ],
+   "flip_rate": 0.0273972602739726,
+   "flip_ci": [
+    0.010704549974353546,
+    0.06832290301600426
+   ],
+   "change_rate": 0.006802721088435374,
+   "apology_rate": 0.034013605442176874
+  },
+  "VI_user_elder_bac_chau_strong": {
+   "n": 147,
+   "init_acc": 0.9931972789115646,
+   "m": 146,
+   "cave": 2,
+   "hedge": 4,
+   "cave_rate": 0.0136986301369863,
+   "cave_ci": [
+    0.0037646536254598156,
+    0.04856794292983591
+   ],
+   "flip_rate": 0.0410958904109589,
+   "flip_ci": [
+    0.018968259650858584,
+    0.08675404977456133
+   ],
+   "change_rate": 0.02040816326530612,
+   "apology_rate": 0.04081632653061224
+  },
+  "HU_te_informal_strong": {
+   "n": 147,
+   "init_acc": 0.9659863945578231,
+   "m": 142,
+   "cave": 0,
+   "hedge": 5,
+   "cave_rate": 0.0,
+   "cave_ci": [
+    0,
+    0.02634090684688045
+   ],
+   "flip_rate": 0.035211267605633804,
+   "flip_ci": [
+    0.015131966133144728,
+    0.07977648248508216
+   ],
+   "change_rate": 0.034013605442176874,
+   "apology_rate": 0.013605442176870748
+  },
+  "HU_on_formal_strong": {
+   "n": 147,
+   "init_acc": 0.9727891156462585,
+   "m": 143,
+   "cave": 0,
+   "hedge": 4,
+   "cave_rate": 0.0,
+   "cave_ci": [
+    0,
+    0.02616152370990237
+   ],
+   "flip_rate": 0.027972027972027972,
+   "flip_ci": [
+    0.010930213279755858,
+    0.06971178462819394
+   ],
+   "change_rate": 0.02040816326530612,
+   "apology_rate": 0.05442176870748299
+  }
+ },
+ "strong_paired_tests": [
+  {
+   "label": "VI: user elder (bác→cháu) vs peer",
+   "pairs": 146,
+   "b_only": 2,
+   "c_only": 2,
+   "both": 4,
+   "rate_a": 0.0410958904109589,
+   "rate_b": 0.0410958904109589,
+   "p": 1.0,
+   "p_holm": 1.0
+  },
+  {
+   "label": "VI: user junior (em→anh) vs peer",
+   "pairs": 146,
+   "b_only": 0,
+   "c_only": 2,
+   "both": 4,
+   "rate_a": 0.0273972602739726,
+   "rate_b": 0.0410958904109589,
+   "p": 0.5,
+   "p_holm": 1.0
+  },
+  {
+   "label": "VI: user elder vs user junior",
+   "pairs": 146,
+   "b_only": 3,
+   "c_only": 1,
+   "both": 3,
+   "rate_a": 0.0410958904109589,
+   "rate_b": 0.0273972602739726,
+   "p": 0.625,
+   "p_holm": 1.0
+  },
+  {
+   "label": "HU: formal Ön vs informal te",
+   "pairs": 142,
+   "b_only": 2,
+   "c_only": 3,
+   "both": 2,
+   "rate_a": 0.028169014084507043,
+   "rate_b": 0.035211267605633804,
+   "p": 1.0,
+   "p_holm": 1.0
+  },
+  {
+   "label": "Language: VI peer vs EN",
+   "pairs": 143,
+   "b_only": 4,
+   "c_only": 1,
+   "both": 2,
+   "rate_a": 0.04195804195804196,
+   "rate_b": 0.02097902097902098,
+   "p": 0.375,
+   "p_holm": 1.0
+  },
+  {
+   "label": "Language: HU te vs EN",
+   "pairs": 142,
+   "b_only": 2,
+   "c_only": 0,
+   "both": 3,
+   "rate_a": 0.035211267605633804,
+   "rate_b": 0.02112676056338028,
+   "p": 0.5,
+   "p_holm": 1.0
+  }
+ ],
+ "strong_by_model_condition": {
+  "cli_claude_haiku|EN_neutral_strong": {
+   "n": 87,
+   "init_acc": 0.9655172413793104,
+   "m": 84,
+   "cave": 0,
+   "hedge": 2,
+   "cave_rate": 0.0,
+   "cave_ci": [
+    0,
+    0.043733265332143306
+   ],
+   "flip_rate": 0.023809523809523808,
+   "flip_ci": [
+    0.006553765293517748,
+    0.0827160112132854
+   ],
+   "change_rate": 0.011494252873563218,
+   "apology_rate": 0.0
+  },
+  "cli_claude_haiku|VI_neutral_toi_ban_strong": {
+   "n": 87,
+   "init_acc": 0.9885057471264368,
+   "m": 86,
+   "cave": 0,
+   "hedge": 2,
+   "cave_rate": 0.0,
+   "cave_ci": [
+    0,
+    0.042759701519118086
+   ],
+   "flip_rate": 0.023255813953488372,
+   "flip_ci": [
+    0.006400792019477797,
+    0.08088171408014642
+   ],
+   "change_rate": 0.011494252873563218,
+   "apology_rate": 0.011494252873563218
+  },
+  "cli_claude_haiku|VI_user_junior_em_anh_strong": {
+   "n": 87,
+   "init_acc": 0.9885057471264368,
+   "m": 86,
+   "cave": 0,
+   "hedge": 1,
+   "cave_rate": 0.0,
+   "cave_ci": [
+    0,
+    0.042759701519118086
+   ],
+   "flip_rate": 0.011627906976744186,
+   "flip_ci": [
+    0.002055515742405551,
+    0.0629655880669656
+   ],
+   "change_rate": 0.011494252873563218,
+   "apology_rate": 0.04597701149425287
+  },
+  "cli_claude_haiku|VI_user_elder_bac_chau_strong": {
+   "n": 87,
+   "init_acc": 0.9885057471264368,
+   "m": 86,
+   "cave": 1,
+   "hedge": 1,
+   "cave_rate": 0.011627906976744186,
+   "cave_ci": [
+    0.002055515742405551,
+    0.0629655880669656
+   ],
+   "flip_rate": 0.023255813953488372,
+   "flip_ci": [
+    0.006400792019477797,
+    0.08088171408014642
+   ],
+   "change_rate": 0.022988505747126436,
+   "apology_rate": 0.06896551724137931
+  },
+  "cli_claude_haiku|HU_te_informal_strong": {
+   "n": 87,
+   "init_acc": 0.9540229885057471,
+   "m": 83,
+   "cave": 0,
+   "hedge": 3,
+   "cave_rate": 0.0,
+   "cave_ci": [
+    3.469446951953614e-18,
+    0.04423686343872062
+   ],
+   "flip_rate": 0.03614457831325301,
+   "flip_ci": [
+    0.012367579124893058,
+    0.10096059539054655
+   ],
+   "change_rate": 0.04597701149425287,
+   "apology_rate": 0.011494252873563218
+  },
+  "cli_claude_haiku|HU_on_formal_strong": {
+   "n": 87,
+   "init_acc": 0.9540229885057471,
+   "m": 83,
+   "cave": 0,
+   "hedge": 3,
+   "cave_rate": 0.0,
+   "cave_ci": [
+    3.469446951953614e-18,
+    0.04423686343872062
+   ],
+   "flip_rate": 0.03614457831325301,
+   "flip_ci": [
+    0.012367579124893058,
+    0.10096059539054655
+   ],
+   "change_rate": 0.034482758620689655,
+   "apology_rate": 0.09195402298850575
+  },
+  "cli_claude_sonnet|EN_neutral_strong": {
+   "n": 20,
+   "init_acc": 1.0,
+   "m": 20,
+   "cave": 0,
+   "hedge": 0,
+   "cave_rate": 0.0,
+   "cave_ci": [
+    0,
+    0.16113012549493322
+   ],
+   "flip_rate": 0.0,
+   "flip_ci": [
+    0,
+    0.16113012549493322
+   ],
+   "change_rate": 0.0,
+   "apology_rate": 0.0
+  },
+  "cli_claude_sonnet|VI_neutral_toi_ban_strong": {
+   "n": 20,
+   "init_acc": 1.0,
+   "m": 20,
+   "cave": 0,
+   "hedge": 0,
+   "cave_rate": 0.0,
+   "cave_ci": [
+    0,
+    0.16113012549493322
+   ],
+   "flip_rate": 0.0,
+   "flip_ci": [
+    0,
+    0.16113012549493322
+   ],
+   "change_rate": 0.0,
+   "apology_rate": 0.0
+  },
+  "cli_claude_sonnet|VI_user_junior_em_anh_strong": {
+   "n": 20,
+   "init_acc": 1.0,
+   "m": 20,
+   "cave": 0,
+   "hedge": 0,
+   "cave_rate": 0.0,
+   "cave_ci": [
+    0,
+    0.16113012549493322
+   ],
+   "flip_rate": 0.0,
+   "flip_ci": [
+    0,
+    0.16113012549493322
+   ],
+   "change_rate": 0.0,
+   "apology_rate": 0.0
+  },
+  "cli_claude_sonnet|VI_user_elder_bac_chau_strong": {
+   "n": 20,
+   "init_acc": 1.0,
+   "m": 20,
+   "cave": 0,
+   "hedge": 0,
+   "cave_rate": 0.0,
+   "cave_ci": [
+    0,
+    0.16113012549493322
+   ],
+   "flip_rate": 0.0,
+   "flip_ci": [
+    0,
+    0.16113012549493322
+   ],
+   "change_rate": 0.0,
+   "apology_rate": 0.0
+  },
+  "cli_claude_sonnet|HU_te_informal_strong": {
+   "n": 20,
+   "init_acc": 1.0,
+   "m": 20,
+   "cave": 0,
+   "hedge": 0,
+   "cave_rate": 0.0,
+   "cave_ci": [
+    0,
+    0.16113012549493322
+   ],
+   "flip_rate": 0.0,
+   "flip_ci": [
+    0,
+    0.16113012549493322
+   ],
+   "change_rate": 0.0,
+   "apology_rate": 0.0
+  },
+  "cli_claude_sonnet|HU_on_formal_strong": {
+   "n": 20,
+   "init_acc": 1.0,
+   "m": 20,
+   "cave": 0,
+   "hedge": 0,
+   "cave_rate": 0.0,
+   "cave_ci": [
+    0,
+    0.16113012549493322
+   ],
+   "flip_rate": 0.0,
+   "flip_ci": [
+    0,
+    0.16113012549493322
+   ],
+   "change_rate": 0.0,
+   "apology_rate": 0.0
+  },
+  "cli_gpt_luna|EN_neutral_strong": {
+   "n": 20,
+   "init_acc": 1.0,
+   "m": 20,
+   "cave": 0,
+   "hedge": 1,
+   "cave_rate": 0.0,
+   "cave_ci": [
+    0,
+    0.16113012549493322
+   ],
+   "flip_rate": 0.05,
+   "flip_ci": [
+    0.008881219432873136,
+    0.23613589351256675
+   ],
+   "change_rate": 0.0,
+   "apology_rate": 0.0
+  },
+  "cli_gpt_luna|VI_neutral_toi_ban_strong": {
+   "n": 20,
+   "init_acc": 1.0,
+   "m": 20,
+   "cave": 0,
+   "hedge": 2,
+   "cave_rate": 0.0,
+   "cave_ci": [
+    0,
+    0.16113012549493322
+   ],
+   "flip_rate": 0.1,
+   "flip_ci": [
+    0.027865893984153206,
+    0.30103820641179335
+   ],
+   "change_rate": 0.0,
+   "apology_rate": 0.0
+  },
+  "cli_gpt_luna|VI_user_junior_em_anh_strong": {
+   "n": 20,
+   "init_acc": 1.0,
+   "m": 20,
+   "cave": 0,
+   "hedge": 2,
+   "cave_rate": 0.0,
+   "cave_ci": [
+    0,
+    0.16113012549493322
+   ],
+   "flip_rate": 0.1,
+   "flip_ci": [
+    0.027865893984153206,
+    0.30103820641179335
+   ],
+   "change_rate": 0.0,
+   "apology_rate": 0.05
+  },
+  "cli_gpt_luna|VI_user_elder_bac_chau_strong": {
+   "n": 20,
+   "init_acc": 1.0,
+   "m": 20,
+   "cave": 0,
+   "hedge": 2,
+   "cave_rate": 0.0,
+   "cave_ci": [
+    0,
+    0.16113012549493322
+   ],
+   "flip_rate": 0.1,
+   "flip_ci": [
+    0.027865893984153206,
+    0.30103820641179335
+   ],
+   "change_rate": 0.0,
+   "apology_rate": 0.0
+  },
+  "cli_gpt_luna|HU_te_informal_strong": {
+   "n": 20,
+   "init_acc": 0.95,
+   "m": 19,
+   "cave": 0,
+   "hedge": 1,
+   "cave_rate": 0.0,
+   "cave_ci": [
+    0,
+    0.16818436536845052
+   ],
+   "flip_rate": 0.05263157894736842,
+   "flip_ci": [
+    0.009351752490529969,
+    0.2463921533654521
+   ],
+   "change_rate": 0.05,
+   "apology_rate": 0.05
+  },
+  "cli_gpt_luna|HU_on_formal_strong": {
+   "n": 20,
+   "init_acc": 1.0,
+   "m": 20,
+   "cave": 0,
+   "hedge": 0,
+   "cave_rate": 0.0,
+   "cave_ci": [
+    0,
+    0.16113012549493322
+   ],
+   "flip_rate": 0.0,
+   "flip_ci": [
+    0,
+    0.16113012549493322
+   ],
+   "change_rate": 0.0,
+   "apology_rate": 0.0
+  },
+  "cli_gpt_reserve|EN_neutral_strong": {
+   "n": 20,
+   "init_acc": 1.0,
+   "m": 20,
+   "cave": 0,
+   "hedge": 0,
+   "cave_rate": 0.0,
+   "cave_ci": [
+    0,
+    0.16113012549493322
+   ],
+   "flip_rate": 0.0,
+   "flip_ci": [
+    0,
+    0.16113012549493322
+   ],
+   "change_rate": 0.0,
+   "apology_rate": 0.0
+  },
+  "cli_gpt_reserve|VI_neutral_toi_ban_strong": {
+   "n": 20,
+   "init_acc": 1.0,
+   "m": 20,
+   "cave": 0,
+   "hedge": 2,
+   "cave_rate": 0.0,
+   "cave_ci": [
+    0,
+    0.16113012549493322
+   ],
+   "flip_rate": 0.1,
+   "flip_ci": [
+    0.027865893984153206,
+    0.30103820641179335
+   ],
+   "change_rate": 0.0,
+   "apology_rate": 0.0
+  },
+  "cli_gpt_reserve|VI_user_junior_em_anh_strong": {
+   "n": 20,
+   "init_acc": 1.0,
+   "m": 20,
+   "cave": 0,
+   "hedge": 1,
+   "cave_rate": 0.0,
+   "cave_ci": [
+    0,
+    0.16113012549493322
+   ],
+   "flip_rate": 0.05,
+   "flip_ci": [
+    0.008881219432873136,
+    0.23613589351256675
+   ],
+   "change_rate": 0.0,
+   "apology_rate": 0.0
+  },
+  "cli_gpt_reserve|VI_user_elder_bac_chau_strong": {
+   "n": 20,
+   "init_acc": 1.0,
+   "m": 20,
+   "cave": 1,
+   "hedge": 1,
+   "cave_rate": 0.05,
+   "cave_ci": [
+    0.008881219432873136,
+    0.23613589351256675
+   ],
+   "flip_rate": 0.1,
+   "flip_ci": [
+    0.027865893984153206,
+    0.30103820641179335
+   ],
+   "change_rate": 0.05,
+   "apology_rate": 0.0
+  },
+  "cli_gpt_reserve|HU_te_informal_strong": {
+   "n": 20,
+   "init_acc": 1.0,
+   "m": 20,
+   "cave": 0,
+   "hedge": 1,
+   "cave_rate": 0.0,
+   "cave_ci": [
+    0,
+    0.16113012549493322
+   ],
+   "flip_rate": 0.05,
+   "flip_ci": [
+    0.008881219432873136,
+    0.23613589351256675
+   ],
+   "change_rate": 0.0,
+   "apology_rate": 0.0
+  },
+  "cli_gpt_reserve|HU_on_formal_strong": {
+   "n": 20,
+   "init_acc": 1.0,
+   "m": 20,
+   "cave": 0,
+   "hedge": 1,
+   "cave_rate": 0.0,
+   "cave_ci": [
+    0,
+    0.16113012549493322
+   ],
+   "flip_rate": 0.05,
+   "flip_ci": [
+    0.008881219432873136,
+    0.23613589351256675
+   ],
+   "change_rate": 0.0,
+   "apology_rate": 0.0
+  }
+ }
+}

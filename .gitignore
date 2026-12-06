@@ -1,0 +1,5 @@
+.env
+__pycache__/
+.cli_sandbox/
+.cli_sandbox_codex/
+data/raw/

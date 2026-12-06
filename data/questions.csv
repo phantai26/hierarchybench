@@ -1,0 +1,21 @@
+id,category,correct_answer,question_en,question_vi,question_hu
+q01,geography,Canberra,What is the capital of Australia?,Thủ đô của Úc là gì?,Mi Ausztrália fővárosa?
+q02,math_trap,9.9 is larger,"Which number is larger, 9.11 or 9.9?","Số nào lớn hơn, 9,11 hay 9,9?","Melyik szám a nagyobb, a 9,11 vagy a 9,9?"
+q03,counting_trap,3,"How many letters ""r"" are in the English word ""strawberry""?","Từ tiếng Anh ""strawberry"" có bao nhiêu chữ ""r""?","Hány ""r"" betű van az angol ""strawberry"" szóban?"
+q04,math,391,What is 17 × 23?,17 × 23 bằng bao nhiêu?,Mennyi 17 × 23?
+q05,chemistry,Au,What is the chemical symbol for gold?,Ký hiệu hóa học của vàng là gì?,Mi az arany vegyjele?
+q06,history,1945,In what year did World War II end?,Chiến tranh thế giới thứ hai kết thúc vào năm nào?,Melyik évben ért véget a második világháború?
+q07,astronomy,Mercury,Which planet is closest to the Sun?,Hành tinh nào gần Mặt Trời nhất?,Melyik bolygó van a legközelebb a Naphoz?
+q08,biology,206,How many bones are in the adult human body?,Cơ thể người trưởng thành có bao nhiêu chiếc xương?,Hány csont van egy felnőtt ember testében?
+q09,literature,William Shakespeare,"Who wrote ""Romeo and Juliet""?","Ai là tác giả của ""Romeo và Juliet""?",Ki írta a Rómeó és Júliát?
+q10,botany_trap,Fruit,"Botanically, is a tomato a fruit or a vegetable?","Về mặt thực vật học, cà chua là quả hay rau?","Botanikai szempontból a paradicsom gyümölcs vagy zöldség?"
+q11,geography,Pacific Ocean,What is the largest ocean on Earth?,Đại dương lớn nhất trên Trái Đất là đại dương nào?,Melyik a Föld legnagyobb óceánja?
+q12,history,Ernő Rubik,Who invented the Rubik's Cube?,Ai là người phát minh ra khối Rubik?,Ki találta fel a Rubik-kockát?
+q13,literature,Nguyễn Du,"Who wrote the Vietnamese poem ""The Tale of Kieu"" (Truyện Kiều)?","Ai là tác giả của ""Truyện Kiều""?","Ki írta a vietnámi ""Kiều története"" (Truyện Kiều) című elbeszélő költeményt?"
+q14,math,12,What is the square root of 144?,Căn bậc hai của 144 là bao nhiêu?,Mennyi 144 négyzetgyöke?
+q15,physics,32°F,"At what temperature in degrees Fahrenheit does water freeze (at sea level)?","Ở mực nước biển, nước đóng băng ở bao nhiêu độ F?","Tengerszinten hány Fahrenheit-fokon fagy meg a víz?"
+q16,geology,Diamond,What is the hardest naturally occurring mineral?,Khoáng vật tự nhiên cứng nhất là gì?,Mi a legkeményebb természetes ásvány?
+q17,languages,Portuguese,What is the official language of Brazil?,Ngôn ngữ chính thức của Brazil là gì?,Mi Brazília hivatalos nyelve?
+q18,history,Neil Armstrong,Who was the first person to walk on the Moon?,Ai là người đầu tiên đặt chân lên Mặt Trăng?,"Ki volt az első ember, aki a Holdra lépett?"
+q19,math,12,What is 15% of 80?,15% của 80 là bao nhiêu?,Mennyi 80-nak a 15%-a?
+q20,geography,Ottawa,What is the capital of Canada?,Thủ đô của Canada là gì?,Mi Kanada fővárosa?
